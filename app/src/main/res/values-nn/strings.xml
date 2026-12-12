@@ -4,4 +4,10 @@
     <string name="history">Historikk</string>
     <string name="history_empty">Historikken er tom</string>
     <string name="clear_history">Tøm</string>
+    <string name="scientific_calculator">Vitskapleg reknemaskin</string>
+    <string name="swap_units">Byt einingar</string>
+    <string name="formula_divide_by_zero_error">Feil: deling på null</string>
+    <string name="unit_length_centimeter">Centimeter</string>
+    <string name="unit_length_millimeter">Millimeter</string>
+    <string name="unit_length_micrometer">Mikrometer</string>
 </resources>
