@@ -18,6 +18,7 @@ import org.fossify.math.databinding.ActivityUnitConverterBinding
 import org.fossify.math.extensions.config
 import org.fossify.math.extensions.updateViewColors
 import org.fossify.math.helpers.CONVERTER_STATE
+import org.fossify.math.helpers.KeypadTouchListener
 import org.fossify.math.helpers.converters.Converter
 import org.fossify.math.helpers.converters.TemperatureConverter
 import org.fossify.math.helpers.getDecimalSeparator
@@ -187,6 +188,7 @@ class UnitConverterActivity : SimpleActivity(), ConverterView.OnUnitChangedListe
             callback(it)
             checkHaptic(it)
         }
+        setOnTouchListener(KeypadTouchListener())
     }
 
     private fun setupDecimalButton() {

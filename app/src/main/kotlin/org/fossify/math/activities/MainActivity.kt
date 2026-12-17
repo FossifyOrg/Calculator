@@ -34,6 +34,7 @@ import org.fossify.math.helpers.Calculator
 import org.fossify.math.helpers.CalculatorImpl
 import org.fossify.math.helpers.DIVIDE
 import org.fossify.math.helpers.HistoryHelper
+import org.fossify.math.helpers.KeypadTouchListener
 import org.fossify.math.helpers.MINUS
 import org.fossify.math.helpers.MULTIPLY
 import org.fossify.math.helpers.PERCENT
@@ -69,7 +70,7 @@ class MainActivity : SimpleActivity(), Calculator {
             calculatorState = saveCalculatorState
         )
         binding.btnPlus?.setOnClickOperation(PLUS)
-        binding.btnMinus?.setOnClickOperation(MINUS)
+        binding.btnMinus?.setOnClickOperation(MINUS, clickOnTouchDown = false)
         binding.btnMultiply?.setOnClickOperation(MULTIPLY)
         binding.btnDivide?.setOnClickOperation(DIVIDE)
         binding.btnPercent?.setOnClickOperation(PERCENT)
@@ -280,15 +281,19 @@ class MainActivity : SimpleActivity(), Calculator {
         binding.btnDecimal?.text = getDecimalSeparator()
     }
 
-    private fun View.setVibratingOnClickListener(callback: (view: View) -> Unit) {
+    private fun View.setVibratingOnClickListener(
+        clickOnTouchDown: Boolean = true,
+        callback: (view: View) -> Unit,
+    ) {
         setOnClickListener {
             callback(it)
             checkHaptic(it)
         }
+        setOnTouchListener(KeypadTouchListener(clickOnTouchDown))
     }
 
-    private fun View.setOnClickOperation(operation: String) {
-        setVibratingOnClickListener {
+    private fun View.setOnClickOperation(operation: String, clickOnTouchDown: Boolean = true) {
+        setVibratingOnClickListener(clickOnTouchDown) {
             calc.handleOperation(operation)
         }
     }
