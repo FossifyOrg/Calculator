@@ -2,7 +2,7 @@
 <resources>
     <string name="unit_converter">ইউনিট কনভার্টার</string>
     <string name="swap_units">ইউনিট পরিবর্তন করুন</string>
-    <string name="formula_divide_by_zero_error">এরর: শুন্য দারা ভাগ</string>
+    <string name="formula_divide_by_zero_error">এরর: শূন্য দ্বারা ভাগ</string>
     <string name="history">ইতিহাস</string>
     <string name="history_empty">ইতিহাস খালি</string>
     <string name="clear_history">মুছে ফেলুন</string>
