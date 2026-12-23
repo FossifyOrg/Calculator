@@ -111,7 +111,7 @@
     <string name="unit_pressure_kilopascal">Κιλοπασκάλ</string>
     <string name="unit_pressure_megapascal">Μεγαπασκάλ</string>
     <string name="unit_pressure_bar">Μπαρ</string>
-    <string name="unit_pressure_millibar">Μίλιμπαρ</string>
+    <string name="unit_pressure_millibar">Μιλιμπάρ</string>
     <string name="unit_pressure_torr">Τορ</string>
     <string name="unit_energy_joule">Τζάουλ</string>
     <string name="unit_energy_kilojoule">Κιλοτζάουλ</string>
