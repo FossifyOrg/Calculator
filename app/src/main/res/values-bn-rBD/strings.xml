@@ -12,7 +12,7 @@
     <string name="unit_length_centimeter">সেন্টিমিটার</string>
     <string name="unit_length_millimeter">মিলিমিটার</string>
     <string name="unit_length_micrometer">মাইক্রোমিটার</string>
-    <string name="unit_length_nanometer">নানোমিটার</string>
+    <string name="unit_length_nanometer">ন্যানোমিটার</string>
     <string name="app_launcher_name">Calculator</string>
     <string name="scientific_calculator">বৈজ্ঞানিক ক্যালকুলেটর</string>
     <string name="unit_area_square_centimeter">বর্গ সেমি</string>
