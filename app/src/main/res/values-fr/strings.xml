@@ -82,7 +82,7 @@
     <string name="unit_time_year">Année</string>
     <string name="faq_1_title">Comment le bouton C (Effacer) fonctionne-t-il \?</string>
     <string name="faq_1_text">En appuyant dessus, vous effacerez un caractère à la fois. Un appui prolongé réinitialisera tous les champs d\'un seul coup.</string>
-    <string name="unit_area_acre">Are</string>
+    <string name="unit_area_acre">Acre</string>
     <string name="unit_temperature_kelvin">Kelvin</string>
     <string name="unit_temperature_fahrenheit">Fahrenheit</string>
     <string name="unit_temperature_celsius">Celsius</string>
