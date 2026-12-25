@@ -39,7 +39,7 @@
     <string name="unit_area_square_meter">Kvadratmeter</string>
     <string name="unit_area_square_centimeter">Kvadratcentimeter</string>
     <string name="unit_area_square_millimeter">Kvadratmillimeter</string>
-    <string name="unit_area_acre">Hektar</string>
+    <string name="unit_area_acre">Acre</string>
     <string name="unit_area_hectare">Hektar</string>
     <string name="unit_volume">Lydstyrke</string>
     <string name="unit_volume_cubic_foot">Kubikfod</string>
