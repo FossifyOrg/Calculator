@@ -32,5 +32,5 @@
     <string name="unit_time_week">Həftə</string>
     <string name="unit_time_year">İl</string>
     <string name="unit_speed">Sürət</string>
-    <string name="unit_pressure_bar">Təzyiq</string>
+    <string name="unit_pressure_bar">Bar</string>
 </resources>
