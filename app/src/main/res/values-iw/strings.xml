@@ -48,7 +48,7 @@
     <string name="unit_length_light_year">שנת אור</string>
     <string name="swap_units">החלפת יחידות</string>
     <string name="unit_length_angstrom">אנגסטרום</string>
-    <string name="unit_length_fathom">עומק</string>
+    <string name="unit_length_fathom">אמת ים</string>
     <string name="unit_length_nautical_mile">מייל ימי</string>
     <string name="unit_length_astronomical_unit">יחידה אסטרונומית</string>
     <string name="unit_volume_centiliter">סנטיליטר</string>
@@ -83,7 +83,7 @@
     <string name="unit_volume_cubic_millimeter">מילימטר מעוקב</string>
     <string name="unit_volume_legal_cup_us">גביע משפטי (ארה\"ב)</string>
     <string name="unit_mass_short_ton">טון קצר</string>
-    <string name="unit_length_parsec">מרחק אסטרונומי</string>
+    <string name="unit_length_parsec">פרסק</string>
     <string name="unit_volume_cubic_inch">אינץ\' מעוקב</string>
     <string name="unit_volume_barrel_us">חבית (ארה\"ב)</string>
     <string name="unit_volume_gallon_imperial">גלון (אימפריאלי)</string>
