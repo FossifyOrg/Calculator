@@ -17,7 +17,7 @@ internal fun copyAction(value: String): () -> Unit {
     val context = LocalContext.current
     return {
         if (isTiramisuPlus()) {
-            context.getSystemService(ClipboardManager::class.java)?.primaryClip = ClipData.newPlainText(null, value)
+            context.getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText(null, value))
         } else {
             context.copyToClipboard(value)
         }
