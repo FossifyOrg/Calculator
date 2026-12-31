@@ -1,9 +1,22 @@
 package org.fossify.math.activities
 
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalView
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import org.fossify.commons.activities.BaseSimpleActivity
 import org.fossify.math.R
+import org.fossify.math.di.appContainer
 
 open class SimpleActivity : BaseSimpleActivity() {
+    @Composable
+    protected fun KeepScreenOnIfEnabled() {
+        val view = LocalView.current
+        LifecycleResumeEffect(view) {
+            view.keepScreenOn = appContainer.config.preventPhoneFromSleeping
+            onPauseOrDispose { view.keepScreenOn = false }
+        }
+    }
+
     override fun getAppIconIDs() = arrayListOf(
         R.mipmap.ic_launcher_red,
         R.mipmap.ic_launcher_pink,

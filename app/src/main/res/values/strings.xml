@@ -1,18 +1,72 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="switch_to_radians">Switch to radians</string>
+    <string name="switch_to_degrees">Switch to degrees</string>
+    <string name="inverse_functions_description">Inverse functions</string>
+    <string name="hyperbolic_functions_description">Hyperbolic functions</string>
+    <string name="sine_description">Sine</string>
+    <string name="cosine_description">Cosine</string>
+    <string name="tangent_description">Tangent</string>
+    <string name="arcsine_description">Inverse sine</string>
+    <string name="arccosine_description">Inverse cosine</string>
+    <string name="arctangent_description">Inverse tangent</string>
+    <string name="hyperbolic_sine_description">Hyperbolic sine</string>
+    <string name="hyperbolic_cosine_description">Hyperbolic cosine</string>
+    <string name="hyperbolic_tangent_description">Hyperbolic tangent</string>
+    <string name="inverse_hyperbolic_sine_description">Inverse hyperbolic sine</string>
+    <string name="inverse_hyperbolic_cosine_description">Inverse hyperbolic cosine</string>
+    <string name="inverse_hyperbolic_tangent_description">Inverse hyperbolic tangent</string>
+    <string name="square_root_description">Square root</string>
+    <string name="cube_root_description">Cube root</string>
+    <string name="nth_root_description">Nth root</string>
+    <string name="square_description">Square</string>
+    <string name="cube_description">Cube</string>
+    <string name="power_description">Power</string>
+    <string name="factorial_description">Factorial</string>
+    <string name="reciprocal_description">Reciprocal</string>
+    <string name="absolute_value_description">Absolute value</string>
+    <string name="natural_logarithm_description">Natural logarithm</string>
+    <string name="common_logarithm_description">Base 10 logarithm</string>
+    <string name="binary_logarithm_description">Base 2 logarithm</string>
+    <string name="exponential_description">Exponential</string>
+    <string name="power_of_ten_description">Power of ten</string>
+    <string name="pi_description">Pi</string>
+    <string name="eulers_number_description">Euler’s number</string>
+    <string name="calculation_timed_out">This calculation is taking too long</string>
+    <string name="legacy_history_number_format">The number format is unclear. Copy the calculation to edit it.</string>
     <string name="app_launcher_name">Calculator</string>
     <string name="scientific_calculator">Scientific Calculator</string>
     <string name="unit_converter">Unit converter</string>
+    <string name="select_unit">Select unit</string>
     <string name="swap_units">Swap units</string>
+    <string name="next_scientific_page">Scientific functions, page %1$d of %2$d. Show next page</string>
+    <string name="all_clear">All clear</string>
+    <string name="parentheses">Parentheses</string>
+    <string name="toggle_sign">Toggle sign</string>
+    <string name="memory_store">Store in memory</string>
+    <string name="memory_clear">Clear memory</string>
+    <string name="memory_recall">Recall memory</string>
+    <string name="memory_add">Add to memory</string>
+    <string name="memory_subtract">Subtract from memory</string>
+    <string name="memory_value">Memory: %1$s</string>
+    <string name="invalid_expression">Invalid expression</string>
+    <string name="undefined_result">Undefined for this input</string>
+    <string name="result_too_large">Result is too large</string>
+    <string name="below_absolute_zero">Temperature cannot be below absolute zero</string>
+    <string name="invalid_number">Enter a valid number</string>
+    <string name="show_live_result">Show result while typing</string>
+    <string name="widget_opacity">Background opacity</string>
 
     <!-- Calculator field -->
-    <string name="formula_divide_by_zero_error">Error: division by zero</string>
+    <string name="formula_divide_by_zero_error">Cannot divide by zero</string>
 
     <!-- History -->
     <string name="history">History</string>
     <string name="history_empty">History is empty</string>
-    <string name="clear_history">Clear</string>
-    <string name="history_cleared">History has been cleared</string>
+    <string name="show_more_history">Show more history</string>
+    <string name="show_less_history">Show less history</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_history_confirmation">Clear all calculation history?</string>
 
     <!-- Settings -->
     <string name="vibrate_on_button_press">Vibrate on button press</string>
@@ -89,7 +143,6 @@
     <string name="unit_mass_long_ton">Long Ton</string>
     <string name="unit_mass_short_ton">Short Ton</string>
     <string name="unit_mass_carat">Carat</string>
-    <string name="unit_mass_carat_metric">Carat (Metric)</string>
 
     <string name="unit_temperature">Temperature</string>
     <string name="unit_temperature_celsius">Celsius</string>
@@ -144,11 +197,39 @@
     <string name="unit_energy_foot_pound">Foot-pound</string>
     <string name="unit_energy_erg">Erg</string>
 
-    <!-- FAQ -->
-    <string name="faq_1_title">How does the C (Clear) button work?</string>
-    <string name="faq_1_text">Tapping on it will remove one character at a time. Long pressing it will reset all fields at once.</string>
+    <string name="unit_data">Data</string>
+    <string name="unit_data_bit">Bit</string>
+    <string name="unit_data_byte">Byte</string>
+    <string name="unit_data_kilobit">Kilobit</string>
+    <string name="unit_data_kilobyte">Kilobyte</string>
+    <string name="unit_data_megabit">Megabit</string>
+    <string name="unit_data_megabyte">Megabyte</string>
+    <string name="unit_data_gigabit">Gigabit</string>
+    <string name="unit_data_gigabyte">Gigabyte</string>
+    <string name="unit_data_terabit">Terabit</string>
+    <string name="unit_data_terabyte">Terabyte</string>
+    <string name="unit_data_petabit">Petabit</string>
+    <string name="unit_data_petabyte">Petabyte</string>
+    <string name="unit_data_kibibit">Kibibit</string>
+    <string name="unit_data_kibibyte">Kibibyte</string>
+    <string name="unit_data_mebibit">Mebibit</string>
+    <string name="unit_data_mebibyte">Mebibyte</string>
+    <string name="unit_data_gibibit">Gibibit</string>
+    <string name="unit_data_gibibyte">Gibibyte</string>
+    <string name="unit_data_tebibit">Tebibit</string>
+    <string name="unit_data_tebibyte">Tebibyte</string>
+    <string name="unit_data_pebibit">Pebibit</string>
+    <string name="unit_data_pebibyte">Pebibyte</string>
+
+    <string name="more_digits">More digits</string>
+    <string name="negative_even_root">A negative number has no real even root</string>
+    <string name="invalid_root_degree">Use a nonzero integer for the root degree</string>
+    <string name="invalid_factorial">Enter zero or a positive integer for a factorial</string>
+    <string name="nonpositive_log">Logarithms require a number greater than 0</string>
+    <string name="more_digits_unavailable">Could not calculate more digits</string>
+
     <!--
         Haven't found some strings? There's more at
-        https://github.com/FossifyOrg/Commons/tree/master/commons/src/main/res
+        https://github.com/FossifyOrg/Commons/tree/main/commons/src/main/res
     -->
 </resources>

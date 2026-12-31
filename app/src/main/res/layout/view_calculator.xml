@@ -1,245 +1,152 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/calculator_holder"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:hapticFeedbackEnabled="true"
     android:layoutDirection="ltr"
     android:orientation="vertical"
-    tools:ignore="HardcodedText">
+    android:padding="8dp">
 
     <TextView
         android:id="@+id/formula"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_weight="2.1"
-        android:fontFamily="sans-serif-light"
+        android:layout_height="0dp"
+        android:layout_weight="0.55"
+        android:autoSizeTextType="uniform"
+        android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="20sp"
+        android:ellipsize="start"
+        android:fontFamily="sans-serif"
         android:gravity="end|bottom"
         android:maxLines="1"
-        android:paddingLeft="@dimen/activity_margin"
-        android:paddingRight="@dimen/activity_margin"
-        android:textSize="@dimen/formula_text_size" />
+        android:paddingHorizontal="8dp" />
 
     <TextView
         android:id="@+id/result"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_weight="1.8"
-        android:fontFamily="sans-serif-light"
-        android:gravity="center_vertical|end"
+        android:layout_height="0dp"
+        android:layout_weight="0.9"
+        android:autoSizeTextType="uniform"
+        android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="36sp"
+        android:ellipsize="start"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="end|center_vertical"
         android:maxLines="1"
-        android:paddingLeft="@dimen/activity_margin"
-        android:paddingRight="@dimen/activity_margin"
-        android:textSize="@dimen/display_text_size"
-        tools:text="0" />
+        android:paddingHorizontal="8dp" />
 
-    <LinearLayout
+    <GridLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_weight="2"
-        android:orientation="horizontal">
-
-        <TextView
-            android:id="@+id/btn_percent"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="%" />
-
-        <TextView
-            android:id="@+id/btn_power"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="^" />
-
-        <TextView
-            android:id="@+id/btn_root"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="√" />
+        android:layout_height="0dp"
+        android:layout_weight="5"
+        android:alignmentMode="alignBounds"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:useDefaultMargins="false">
 
         <TextView
             android:id="@+id/btn_reset"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="AC"
-            android:visibility="gone" />
+            style="@style/WidgetKey"
+            android:contentDescription="@string/all_clear"
+            android:text="@string/widget_key_all_clear" />
+
+        <TextView
+            android:id="@+id/btn_parentheses"
+            style="@style/WidgetKey"
+            android:autoSizeMaxTextSize="22sp"
+            android:contentDescription="@string/parentheses"
+            android:paddingBottom="4dp"
+            android:text="@string/widget_key_parentheses" />
+
+        <TextView
+            android:id="@+id/btn_percent"
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_percent" />
 
         <TextView
             android:id="@+id/btn_divide"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="÷" />
-
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_weight="2"
-        android:orientation="horizontal">
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_divide" />
 
         <TextView
             android:id="@+id/btn_7"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="7" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_7" />
 
         <TextView
             android:id="@+id/btn_8"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="8" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_8" />
 
         <TextView
             android:id="@+id/btn_9"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="9" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_9" />
 
         <TextView
             android:id="@+id/btn_multiply"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="×" />
-
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_weight="2"
-        android:orientation="horizontal">
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_multiply" />
 
         <TextView
             android:id="@+id/btn_4"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="4" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_4" />
 
         <TextView
             android:id="@+id/btn_5"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="5" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_5" />
 
         <TextView
             android:id="@+id/btn_6"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="6" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_6" />
 
         <TextView
             android:id="@+id/btn_minus"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="-" />
-
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_weight="2"
-        android:orientation="horizontal">
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_minus" />
 
         <TextView
             android:id="@+id/btn_1"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="1" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_1" />
 
         <TextView
             android:id="@+id/btn_2"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="2" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_2" />
 
         <TextView
             android:id="@+id/btn_3"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="3" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_3" />
 
         <TextView
             android:id="@+id/btn_plus"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="+" />
-
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_weight="2"
-        android:orientation="horizontal">
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_plus" />
 
         <TextView
             android:id="@+id/btn_0"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="0" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_0" />
 
         <TextView
             android:id="@+id/btn_decimal"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="." />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_decimal" />
 
         <TextView
             android:id="@+id/btn_clear"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="C" />
+            style="@style/WidgetKey"
+            android:contentDescription="@string/delete"
+            android:text="@string/widget_key_backspace" />
 
         <TextView
             android:id="@+id/btn_equals"
-            style="@style/MyButton"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="=" />
+            style="@style/WidgetKey"
+            android:text="@string/widget_key_equals" />
 
-    </LinearLayout>
+    </GridLayout>
 </LinearLayout>

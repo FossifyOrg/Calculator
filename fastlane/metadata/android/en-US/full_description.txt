@@ -2,13 +2,13 @@ Introducing Fossify Calculator – your versatile and efficient tool for all you
 <b>📶 OFFLINE FUNCTIONALITY:</b><br>
 Fossify Calculator operates entirely offline without needing internet permissions. Use it anytime, anywhere, and experience enhanced privacy, security, and stability.<br><br>
 <b>🌐 MULTIPLE FUNCTIONS:</b><br>
-Whether you need to multiply, divide, or calculate roots and powers, Fossify Calculator has got you covered. It's designed for everyday calculations and more advanced operations, making it a reliable tool for a variety of mathematical needs.<br><br>
+See results as you type, use scientific functions, and convert units of length, temperature, data size and more.<br><br>
 <b>📳 CUSTOMIZABLE SETTINGS:</b><br>
 Tailor your experience with customizable settings. Toggle vibrations on button presses, prevent your phone from sleeping while using the app, and adjust the interface to your liking.<br><br>
 <b>🔒 PRIVACY AND SECURITY:</b><br>
 Your privacy is paramount. Fossify Calculator does not collect or share any user information with third parties. Use the app with peace of mind, knowing your data is secure.<br><br>
 <b>📊 OPERATIONS HISTORY:</b><br>
-Access a history of your calculations for quick reference. Easily browse through recent operations to review or continue your work.<br><br>
+Access a history of your calculations for quick reference. Tap a formula to edit it or a result to insert it into your current calculation.<br><br>
 <b>🎨 PERSONALIZED EXPERIENCE:</b><br>
 Personalize your calculator with customizable colors. Adjust text and background colors to match your style and preferences, creating a visually appealing and easy-to-use interface.<br><br>
 <b>🌐 OPEN-SOURCE TRANSPARENCY:</b><br>

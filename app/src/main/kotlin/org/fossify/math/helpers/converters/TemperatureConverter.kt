@@ -9,14 +9,15 @@ object TemperatureConverter : Converter {
     override val imageResId: Int = R.drawable.ic_thermostat_vector
     override val key: String = "TemperatureConverter"
 
-    sealed class Unit(nameResId: Int, symbolResId: Int, factor: BigDecimal, key: String) :
-        Converter.Unit(nameResId, symbolResId, factor, key) {
-
-        data object Celsius : Unit(
+    enum class Unit(
+        override val nameResId: Int,
+        override val symbolResId: Int,
+        override val factor: BigDecimal,
+    ) : Converter.Unit {
+        Celsius(
             nameResId = R.string.unit_temperature_celsius,
             symbolResId = R.string.unit_temperature_celsius_symbol,
             factor = BigDecimal.ONE,
-            key = "Celsius"
         ) {
             private val KELVIN_OFFSET = BigDecimal("273.15")
 
@@ -25,50 +26,33 @@ object TemperatureConverter : Converter {
 
             override fun fromBase(value: BigDecimal): BigDecimal =
                 value.subtract(KELVIN_OFFSET, MATH_CONTEXT)
-        }
-
-        data object Fahrenheit : Unit(
+        },
+        Fahrenheit(
             nameResId = R.string.unit_temperature_fahrenheit,
             symbolResId = R.string.unit_temperature_fahrenheit_symbol,
-            factor = BigDecimal("9").divide(BigDecimal("5"), MATH_CONTEXT),
-            key = "Fahrenheit"
+            factor = BigDecimal("1.8"),
         ) {
-            private val CELSIUS_OFFSET = BigDecimal("32")
+            private val RANKINE_OFFSET = BigDecimal("459.67")
 
             override fun toBase(value: BigDecimal): BigDecimal =
-                Celsius.toBase(
-                    value.subtract(CELSIUS_OFFSET, MATH_CONTEXT)
-                        .divide(factor, MATH_CONTEXT)
-                )
+                value.add(RANKINE_OFFSET, MATH_CONTEXT).divide(factor, MATH_CONTEXT)
 
             override fun fromBase(value: BigDecimal): BigDecimal =
-                Celsius.fromBase(value)
-                    .multiply(factor, MATH_CONTEXT)
-                    .add(CELSIUS_OFFSET, MATH_CONTEXT)
-        }
-
-        data object Rankine : Unit(
+                value.multiply(factor, MATH_CONTEXT).subtract(RANKINE_OFFSET, MATH_CONTEXT)
+        },
+        Rankine(
             nameResId = R.string.unit_temperature_rankine,
             symbolResId = R.string.unit_temperature_rankine_symbol,
             factor = BigDecimal("5").divide(BigDecimal("9"), MATH_CONTEXT),
-            key = "Rankine"
-        )
-
-        data object Kelvin : Unit(
+        ),
+        Kelvin(
             nameResId = R.string.unit_temperature_kelvin,
             symbolResId = R.string.unit_temperature_kelvin_symbol,
             factor = BigDecimal.ONE,
-            key = "Kelvin"
-        )
+        ),
     }
 
-    override val units: List<Unit> = listOf(
-        Unit.Celsius,
-        Unit.Fahrenheit,
-        Unit.Rankine,
-        Unit.Kelvin,
-    )
-
+    override val units = Unit.entries
     override val defaultTopUnit: Unit = Unit.Celsius
     override val defaultBottomUnit: Unit = Unit.Kelvin
 }

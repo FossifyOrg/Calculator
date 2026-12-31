@@ -2,36 +2,27 @@
 <SmellBaseline>
   <ManuallySuppressedIssues/>
   <CurrentIssues>
-    <ID>CyclomaticComplexMethod:CalculatorImpl.kt$CalculatorImpl$fun handleOperation(operation: String)</ID>
-    <ID>CyclomaticComplexMethod:CalculatorImpl.kt$CalculatorImpl$private fun calculateResult()</ID>
-    <ID>CyclomaticComplexMethod:MyWidgetProvider.kt$MyWidgetProvider$private fun myAction(action: String, context: Context)</ID>
-    <ID>EmptyFunctionBlock:WidgetConfigureActivity.kt$WidgetConfigureActivity.&lt;no name provided&gt;${}</ID>
-    <ID>ForEachOnRange:Context.kt$(0 until cnt).map { viewGroup.getChildAt(it) }</ID>
-    <ID>MagicNumber:CalculatorImpl.kt$CalculatorImpl$3</ID>
-    <ID>MagicNumber:CalculatorImpl.kt$CalculatorImpl$4</ID>
-    <ID>MagicNumber:CalculatorImpl.kt$CalculatorImpl$5</ID>
-    <ID>MagicNumber:CalculatorImpl.kt$CalculatorImpl$6</ID>
-    <ID>MagicNumber:CalculatorImpl.kt$CalculatorImpl$7</ID>
-    <ID>MagicNumber:CalculatorImpl.kt$CalculatorImpl$8</ID>
-    <ID>MagicNumber:CalculatorImpl.kt$CalculatorImpl$9</ID>
-    <ID>MagicNumber:ConverterView.kt$ConverterView$3</ID>
-    <ID>MagicNumber:ConverterView.kt$ConverterView$4</ID>
-    <ID>MagicNumber:ConverterView.kt$ConverterView$5</ID>
-    <ID>MagicNumber:ConverterView.kt$ConverterView$6</ID>
-    <ID>MagicNumber:ConverterView.kt$ConverterView$7</ID>
-    <ID>MagicNumber:ConverterView.kt$ConverterView$8</ID>
-    <ID>MagicNumber:ConverterView.kt$ConverterView$9</ID>
-    <ID>MagicNumber:WidgetConfigureActivity.kt$WidgetConfigureActivity$100</ID>
-    <ID>MaxLineLength:Context.kt$// we are reusing the same layout in the app and widget, but cannot use MyTextView etc in a widget, so color regular view types like this</ID>
-    <ID>MaxLineLength:MyWidgetProvider.kt$MyWidgetProvider$DECIMAL</ID>
-    <ID>NestedBlockDepth:CalculatorImpl.kt$CalculatorImpl$fun handleOperation(operation: String)</ID>
-    <ID>NestedBlockDepth:ConverterView.kt$ConverterView$fun deleteCharacter()</ID>
-    <ID>NestedBlockDepth:ConverterView.kt$ConverterView$private fun updateBottomValue()</ID>
-    <ID>TooGenericExceptionCaught:Context.kt$e: Exception</ID>
-    <ID>TooManyFunctions:CalculatorImpl.kt$CalculatorImpl</ID>
-    <ID>TooManyFunctions:ConverterView.kt$ConverterView : LinearLayout</ID>
-    <ID>TooManyFunctions:MainActivity.kt$MainActivity : SimpleActivityCalculator</ID>
-    <ID>TooManyFunctions:MyWidgetProvider.kt$MyWidgetProvider : AppWidgetProviderCalculator</ID>
-    <ID>UnusedPrivateMember:SettingsScreen.kt$@MyDevices @Composable private fun SettingsScreenPreview( @PreviewParameter(BooleanPreviewParameterProvider::class) showCheckmarksOnSwitches: Boolean )</ID>
+    <ID>CyclomaticComplexMethod:CalculatorDisplay.kt:@Composable internal fun CalculatorDisplay</ID>
+    <ID>CyclomaticComplexMethod:CalculatorKeypad.kt:@Composable private fun ScientificRows</ID>
+    <ID>CyclomaticComplexMethod:CalculatorReducer.kt:CalculatorReducer$fun reduceWithoutPreview: CalculatorState</ID>
+    <ID>CyclomaticComplexMethod:CalculatorReducer.kt:private fun CalculatorState.targetOperandRange: IntRange?</ID>
+    <ID>CyclomaticComplexMethod:CalculatorReducer.kt:private fun normalizeMultiplicationLetters: String</ID>
+    <ID>CyclomaticComplexMethod:CalculatorScreen.kt:@Composable private fun StackedCalculatorContent</ID>
+    <ID>CyclomaticComplexMethod:ExpressionEngine.kt:Evaluator$private fun function: UnifiedReal</ID>
+    <ID>CyclomaticComplexMethod:ExpressionEngine.kt:ExpressionEngine$fun evaluate: EvaluationResult</ID>
+    <ID>CyclomaticComplexMethod:ExpressionEngine.kt:Lexer$private fun number: Token.Number</ID>
+    <ID>CyclomaticComplexMethod:ExpressionEngine.kt:private fun Expr.inAngleUnit: String</ID>
+    <ID>LoopWithTooManyJumpStatements:CalculatorDisplayText.kt:while</ID>
+    <ID>MagicNumber:CalculatorDisplayText.kt:3</ID>
+    <ID>MagicNumber:CalculatorNumberFormatter.kt:CalculatorNumberFormatter$3</ID>
+    <ID>MagicNumber:CalculatorReducer.kt:CalculatorReducer$9</ID>
+    <ID>MagicNumber:ExpressionEngine.kt:Evaluator$3</ID>
+    <ID>ReturnCount:ExpressionEngine.kt:Parser$private fun parseIdentifier: Expr</ID>
+    <ID>ThrowsCount:ExpressionEngine.kt:Evaluator$private fun root: UnifiedReal</ID>
+    <ID>ThrowsCount:ExpressionEngine.kt:Parser$private fun parseRoot: Expr</ID>
+    <ID>TooManyFunctions:CalculatorReducer.kt:CalculatorReducer</ID>
+    <ID>TooManyFunctions:CalculatorReducer.kt:org.fossify.math.domain.CalculatorReducer.kt</ID>
+    <ID>TooManyFunctions:ExpressionEngine.kt:Evaluator</ID>
+    <ID>TooManyFunctions:UnitConverterReducer.kt:UnitConverterReducer</ID>
   </CurrentIssues>
 </SmellBaseline>

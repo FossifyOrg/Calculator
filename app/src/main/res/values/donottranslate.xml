@@ -3,7 +3,7 @@
     <string name="app_name">Fossify Calculator</string>
     <string name="package_name">org.fossify.math</string>
 
-    <string name="unit_name_with_symbol_format">%s (%s)</string>
+    <string name="unit_name_with_symbol_format">%1$s (%2$s)</string>
     <string name="unit_length_kilometer_symbol">km</string>
     <string name="unit_length_meter_symbol">m</string>
     <string name="unit_length_centimeter_symbol">cm</string>
@@ -61,7 +61,7 @@
     <string name="unit_mass_gram_symbol">g</string>
     <string name="unit_mass_kilogram_symbol">kg</string>
     <string name="unit_mass_milligram_symbol">mg</string>
-    <string name="unit_mass_microgram_symbol">μm</string>
+    <string name="unit_mass_microgram_symbol">μg</string>
     <string name="unit_mass_tonne_symbol">t</string>
     <string name="unit_mass_pound_symbol">lb</string>
     <string name="unit_mass_ounce_symbol">oz</string>
@@ -70,8 +70,33 @@
     <string name="unit_mass_stone_symbol">st</string>
     <string name="unit_mass_long_ton_symbol">ton</string>
     <string name="unit_mass_short_ton_symbol">sh tn</string>
-    <string name="unit_mass_carat_symbol">kt</string>
-    <string name="unit_mass_carat_metric_symbol">ct</string>
+    <string name="unit_mass_carat_symbol">ct</string>
+
+    <string name="degrees_short">Deg</string>
+    <string name="radians_short">Rad</string>
+    <string name="second_functions">2nd</string>
+    <string name="hyperbolic_functions">hyp</string>
+
+    <string name="widget_key_all_clear">AC</string>
+    <string name="widget_key_parentheses">( )</string>
+    <string name="widget_key_percent">%</string>
+    <string name="widget_key_divide">÷</string>
+    <string name="widget_key_7">7</string>
+    <string name="widget_key_8">8</string>
+    <string name="widget_key_9">9</string>
+    <string name="widget_key_multiply">×</string>
+    <string name="widget_key_4">4</string>
+    <string name="widget_key_5">5</string>
+    <string name="widget_key_6">6</string>
+    <string name="widget_key_minus">−</string>
+    <string name="widget_key_1">1</string>
+    <string name="widget_key_2">2</string>
+    <string name="widget_key_3">3</string>
+    <string name="widget_key_plus">+</string>
+    <string name="widget_key_0">0</string>
+    <string name="widget_key_decimal">.</string>
+    <string name="widget_key_backspace">⌫</string>
+    <string name="widget_key_equals">=</string>
 
     <string name="unit_temperature_celsius_symbol">°C</string>
     <string name="unit_temperature_fahrenheit_symbol">°F</string>
@@ -79,7 +104,7 @@
     <string name="unit_temperature_kelvin_symbol">K</string>
 
     <string name="unit_time_hour_symbol">h</string>
-    <string name="unit_time_minute_symbol">m</string>
+    <string name="unit_time_minute_symbol">min</string>
     <string name="unit_time_second_symbol">s</string>
     <string name="unit_time_millisecond_symbol">ms</string>
     <string name="unit_time_day_symbol">d</string>
@@ -120,4 +145,27 @@
     <string name="unit_energy_therm_symbol">thm</string>
     <string name="unit_energy_foot_pound_symbol">ft⋅lbf</string>
     <string name="unit_energy_erg_symbol">erg</string>
+
+    <string name="unit_data_bit_symbol">bit</string>
+    <string name="unit_data_byte_symbol">B</string>
+    <string name="unit_data_kilobit_symbol">kbit</string>
+    <string name="unit_data_kilobyte_symbol">kB</string>
+    <string name="unit_data_megabit_symbol">Mbit</string>
+    <string name="unit_data_megabyte_symbol">MB</string>
+    <string name="unit_data_gigabit_symbol">Gbit</string>
+    <string name="unit_data_gigabyte_symbol">GB</string>
+    <string name="unit_data_terabit_symbol">Tbit</string>
+    <string name="unit_data_terabyte_symbol">TB</string>
+    <string name="unit_data_petabit_symbol">Pbit</string>
+    <string name="unit_data_petabyte_symbol">PB</string>
+    <string name="unit_data_kibibit_symbol">Kibit</string>
+    <string name="unit_data_kibibyte_symbol">KiB</string>
+    <string name="unit_data_mebibit_symbol">Mibit</string>
+    <string name="unit_data_mebibyte_symbol">MiB</string>
+    <string name="unit_data_gibibit_symbol">Gibit</string>
+    <string name="unit_data_gibibyte_symbol">GiB</string>
+    <string name="unit_data_tebibit_symbol">Tibit</string>
+    <string name="unit_data_tebibyte_symbol">TiB</string>
+    <string name="unit_data_pebibit_symbol">Pibit</string>
+    <string name="unit_data_pebibyte_symbol">PiB</string>
 </resources>
