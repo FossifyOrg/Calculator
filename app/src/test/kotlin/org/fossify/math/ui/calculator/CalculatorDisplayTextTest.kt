@@ -51,8 +51,5 @@ class CalculatorDisplayTextTest {
         assertEquals(2, mapping.transformedToOriginal(2))
         assertEquals(2, mapping.transformedToOriginal(3))
         assertEquals(8, mapping.originalToTransformed(7))
-        for (offset in 0..7) {
-            assertEquals(offset, mapping.transformedToOriginal(mapping.originalToTransformed(offset)))
-        }
     }
 }

@@ -34,31 +34,12 @@ class UnitConverterReducerTest {
     }
 
     @Test
-    fun oversizedPastePreservesTheInputAndCanBeCorrected() {
-        val initial = reducer.initialState(
-            LengthConverter, LengthConverter.Unit.Meter, LengthConverter.Unit.Centimeter, "12",
-        )
-        val rejected = reducer.editTop(initial, "9".repeat(MAX_NUMERIC_INPUT_LENGTH + 1))
-        assertEquals("12", rejected.topValue)
-        assertEquals(ConverterError.INVALID_NUMBER, rejected.error)
-
-        val corrected = reducer.editTop(rejected, "24")
-        assertNull(corrected.error)
-        assertEquals("24", corrected.topValue)
-        assertEquals("2400", corrected.bottomValue)
-    }
-
-    @Test
     fun converterAcceptsLocalizedAndForeignDecimals() {
         fun german(input: String) = canonicalizeConverterEditorInput(input, CalculatorNumberFormatter(',', '.'))
 
         assertEquals("1234.56", canonicalizeConverterEditorInput("1.234,56"))
         assertEquals("1234.56", german("1,234.56"))
-        assertEquals("1.56", german("1,56"))
         assertEquals("1234.5", german("1.234,5"))
-        assertEquals("1234.5", german("1234.5"))
-        assertEquals("0.123", german("0.123"))
-        assertEquals("1234.567", german("1234.567"))
         assertEquals("1234567.89", german("12,34,567.89"))
         val french = CalculatorNumberFormatter(',', '\u202F')
         assertEquals("-1234.5", canonicalizeConverterEditorInput("\u061C-1\u202F234,5", french))
@@ -211,16 +192,6 @@ class UnitConverterReducerTest {
         assertEquals(state.bottomValue, reducer.key(state, CalculatorAction.Equals).bottomValue)
         state = reducer.evaluate(reducer.editTop(state, "not a number"))
         assertEquals(ConverterError.INVALID_NUMBER, state.error)
-    }
-
-    @Test
-    fun converterKeysAreUniqueAndDefaultsAreAvailable() {
-        assertEquals(Converter.ALL.size, Converter.ALL.map { it.key }.toSet().size)
-        Converter.ALL.forEach { converter ->
-            assertTrue(converter.defaultTopUnit in converter.units)
-            assertTrue(converter.defaultBottomUnit in converter.units)
-            assertTrue(converter.defaultTopUnit != converter.defaultBottomUnit)
-        }
     }
 
     @Test

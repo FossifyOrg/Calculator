@@ -45,7 +45,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -55,7 +54,6 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.LocalView
-import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -97,10 +95,7 @@ fun CalculatorScreen(
     onMoreApps: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val windowSize = LocalWindowInfo.current.containerSize
-    val landscape = windowSize.width > windowSize.height
-    var landscapeScientific by rememberSaveable { mutableStateOf(true) }
-    val scientific = if (landscape) landscapeScientific else calculatorState.mode == CalculatorMode.SCIENTIFIC
+    val scientific = calculatorState.mode == CalculatorMode.SCIENTIFIC
     val clearHistoryDialogState = rememberAlertDialogState()
     val editor = rememberCalculatorEditor(onCalculatorAction)
     BackHandler(enabled = showHistory, onBack = onDismissHistory)
@@ -110,12 +105,8 @@ fun CalculatorScreen(
             CalculatorTopBar(
                 scientific = scientific,
                 onToggleScientific = { enabled ->
-                    if (landscape) {
-                        landscapeScientific = enabled
-                    } else {
-                        val mode = if (enabled) CalculatorMode.SCIENTIFIC else CalculatorMode.BASIC
-                        onCalculatorAction(CalculatorAction.SetMode(mode))
-                    }
+                    val mode = if (enabled) CalculatorMode.SCIENTIFIC else CalculatorMode.BASIC
+                    onCalculatorAction(CalculatorAction.SetMode(mode))
                 },
                 onOpenConverter = onOpenConverter,
                 memory = { MemoryMenu(calculatorState, formatter, onCalculatorAction) },
