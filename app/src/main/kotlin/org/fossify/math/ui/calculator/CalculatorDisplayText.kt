@@ -10,6 +10,9 @@ internal fun CalculatorNumberFormatter.displayExpression(expression: String): St
     return groupedText(expression)
 }
 
+internal fun String.forClipboard(groupingSeparator: Char): String =
+    replace(groupingSeparator.toString(), "").replace('−', '-')
+
 internal fun CalculatorNumberFormatter.expressionVisualTransformation() = VisualTransformation { text ->
     val offsets = IntArray(text.length + 1)
     val grouped = groupedText(text.text.replace(decimalSeparator, '.'), offsets)
@@ -33,6 +36,7 @@ private fun CalculatorNumberFormatter.groupedText(expression: String, offsets: I
             append(
                 when (character) {
                     '.' -> decimalSeparator
+                    '-' -> '−'
                     '\n', '\r', '\t' -> ' '
                     else -> character
                 }

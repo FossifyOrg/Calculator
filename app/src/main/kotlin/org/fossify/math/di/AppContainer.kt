@@ -34,6 +34,7 @@ class AppContainer(context: Context) {
             HistoryRepository(database.calculatorDao()),
         ).also { session ->
             scope.launch {
+                session.awaitWidgetState()
                 session.state.distinctUntilChanged { old, new ->
                     old.widgetFormula == new.widgetFormula && old.justEvaluated == new.justEvaluated &&
                             old.preview?.value == new.preview?.value && old.error == new.error

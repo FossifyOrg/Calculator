@@ -109,11 +109,11 @@ class UnitConverterReducer {
     }
 
     fun evaluate(state: UnitConverterState): UnitConverterState =
-        convert(state, ExpressionEngine.evaluate(state.inputValue.completedForEvaluation()))
+        convert(state, ExpressionEngine.evaluate(state.inputValue.withoutTrailingOperator().completedForEvaluation()))
 
     private fun recalculate(state: UnitConverterState): UnitConverterState {
         state.input.preview?.let { return convert(state, it) }
-        val input = state.inputValue.ifEmpty { "0" }
+        val input = state.inputValue.ifEmpty { "0" }.withoutTrailingOperator()
         val decimal = input.toBigDecimalOrNull() ?: return state.withOutput("")
         return try {
             convert(state, EvaluationResult.Success(decimal.checkedMagnitude(), input, null))

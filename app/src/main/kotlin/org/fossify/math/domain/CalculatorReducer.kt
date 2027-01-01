@@ -249,7 +249,7 @@ class CalculatorReducer {
     }
 
     private fun insertOperator(state: CalculatorState, operator: String): CalculatorState {
-        var prepared = prepareForInput(state, beginsValue = false, groupNegative = operator == "^").afterRootDegree()
+        val prepared = prepareForInput(state, beginsValue = false, groupNegative = operator == "^").afterRootDegree()
         val selection = prepared.selection.clamp(prepared.expression.length)
         if (!selection.isCollapsed) {
             return replaceSelection(prepared, operator)
@@ -262,8 +262,8 @@ class CalculatorReducer {
         if (previous.isBinaryOperator()) {
             return replaceTrailingOperator(prepared, operator, previousIndex, previous)
         }
-        if (previous == '.') prepared = replaceSelection(prepared, "0")
-        return replaceSelection(prepared, operator)
+        val next = replaceSelection(prepared, if (previous == '.') "0$operator" else operator)
+        return if (selection.max == prepared.expression.length) next.copy(preview = state.preview) else next
     }
 
     private fun replaceTrailingOperator(
@@ -524,13 +524,12 @@ class CalculatorReducer {
 
     fun refreshPreview(state: CalculatorState): CalculatorState {
         if (state.justEvaluated) return state
-        val trailingOperator = state.expression.lastOrNull().isBinaryOperator()
-        val input = if (trailingOperator) state.expression.dropLast(1) else state.expression
+        val input = state.expression.withoutTrailingOperator()
         val preview = ExpressionEngine.evaluate(input.completedForEvaluation(), state.angleUnit)
         return state.copy(
             preview = preview as? EvaluationResult.Success,
             error = (preview as? EvaluationResult.Failure)?.error,
-            resultText = if (trailingOperator) null else (preview as? EvaluationResult.Success)?.decimalText,
+            resultText = if (input == state.expression) (preview as? EvaluationResult.Success)?.decimalText else null,
             continuationExpression = null,
             continuationAngleUnit = null,
         )
@@ -690,6 +689,8 @@ private fun String.charBefore(index: Int): Char? = getOrNull(index - 1)
 private fun Char?.isMinus(): Boolean = this == '−' || this == '-'
 
 private fun Char?.isBinaryOperator(): Boolean = this == '+' || isMinus() || this == '×' || this == '÷' || this == '^'
+
+internal fun String.withoutTrailingOperator() = if (lastOrNull().isBinaryOperator()) dropLast(1) else this
 
 internal fun String.completedForEvaluation(): String {
     if (!lastOrNull().endsValue()) return this

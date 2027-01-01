@@ -17,6 +17,7 @@ import org.fossify.math.di.appContainer
 import org.fossify.math.domain.CalculatorNumberFormatter
 import org.fossify.math.domain.CalculatorState
 import org.fossify.math.domain.displayText
+import org.fossify.math.domain.isPlainCalculatorNumber
 import org.fossify.math.ui.calculator.displayExpression
 import org.fossify.math.ui.widget.WidgetAppearanceState
 import java.util.Locale
@@ -64,6 +65,7 @@ internal object CalculatorWidget {
         val result = when {
             state.error != null -> "—"
             state.expression.isBlank() -> "0"
+            !state.justEvaluated && state.expression.isPlainCalculatorNumber() -> formula
             interactive && !state.justEvaluated && !context.appContainer.config.showLiveResult -> ""
             state.preview != null -> formatter.displayExpression(state.preview.displayText)
             else -> ""

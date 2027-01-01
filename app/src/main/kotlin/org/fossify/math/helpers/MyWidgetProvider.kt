@@ -21,7 +21,7 @@ class MyWidgetProvider : AppWidgetProvider() {
     ) {
         runWidgetUpdate {
             val container = context.appContainer
-            val state = container.calculator.widgetState()
+            val state = container.calculator.awaitWidgetState()
             val config = container.config
             val appearance = WidgetAppearanceState(config.widgetBgColor, config.widgetTextColor)
             val views = CalculatorWidget.create(context, state, appearance, interactive = true)

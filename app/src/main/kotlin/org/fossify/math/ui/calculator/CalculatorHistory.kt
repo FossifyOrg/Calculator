@@ -177,7 +177,7 @@ private fun HistoryEntry(
 private class HistoryClipboard(private val clipboard: Clipboard, private val separator: Char) : Clipboard by clipboard {
     override suspend fun setClipEntry(clipEntry: ClipEntry?) {
         val text = clipEntry?.clipData?.getItemAt(0)?.text ?: return clipboard.setClipEntry(clipEntry)
-        val value = text.toString().replace(separator.toString(), "")
+        val value = text.toString().forClipboard(separator)
         clipboard.setClipEntry(ClipEntry(ClipData.newPlainText(null, value)))
     }
 }

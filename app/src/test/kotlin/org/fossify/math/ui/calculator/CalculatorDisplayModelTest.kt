@@ -1,11 +1,11 @@
 package org.fossify.math.ui.calculator
 
-import org.junit.Assert.assertEquals
-import org.junit.Assert.assertNull
-import org.junit.Test
 import org.fossify.math.domain.CalculatorAction
 import org.fossify.math.domain.CalculatorNumberFormatter
 import org.fossify.math.domain.CalculatorReducer
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
 
 class CalculatorDisplayModelTest {
     private val reducer = CalculatorReducer()
@@ -35,7 +35,7 @@ class CalculatorDisplayModelTest {
             "2^53−1" to "9,007,199,254,740,991",
             "1−10^−16" to "0.9999999999999999",
             "1÷8" to "0.125",
-            "2−5000" to "-4,998",
+            "2−5000" to "−4,998",
             "2÷3" to "0.666666666666667",
         )
         for ((expression, expected) in cases) {

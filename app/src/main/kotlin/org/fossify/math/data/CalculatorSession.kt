@@ -39,7 +39,7 @@ class CalculatorSession internal constructor(
         }
     }
 
-    internal suspend fun widgetState(): CalculatorState {
+    internal suspend fun awaitWidgetState(): CalculatorState {
         restoration.join()
         inputOrder.withLock { previewJob }?.join()
         return state.value
@@ -95,18 +95,11 @@ class CalculatorSession internal constructor(
         } else {
             reducer.reduceWithoutPreview(previous, action)
         }
-        if (action is CalculatorAction.Operator && previous.resultText != null &&
-            next.expression == previous.expression + action.value
-        ) {
-            previewJob?.cancel()
-            mutableState.value = next.copy(preview = previous.preview)
-            return
-        }
         mutableState.value = next
         if (previous.expression != next.expression || previous.angleUnit != next.angleUnit ||
             previous.justEvaluated != next.justEvaluated
         ) {
-            schedulePreview(next)
+            if (next.preview == null) schedulePreview(next) else previewJob?.cancel()
         }
     }
 

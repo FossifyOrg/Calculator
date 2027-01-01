@@ -24,6 +24,8 @@ internal fun canonicalizeLocalizedNumberSeparators(
             val (whole, numerator, denominator) = mixed.destructured
             append("($whole+$numerator/$denominator)")
             index = mixed.range.last + 1
+        } else if (scientificNumber.matchesAt(text, start)) {
+            append(token.replace(',', '.'))
         } else if ('.' in token && (',' in token || allowDotDecimal)) {
             append(token.canonicalizeNumberToken(dotDecimalFormat))
         } else {
@@ -120,6 +122,7 @@ internal fun String.withRootSeparators(): String {
     return text.toString()
 }
 
+private val scientificNumber = Regex("""\d+[.,]\d+[eE][+−-]?\d+""")
 private val mixedFraction = Regex("""(\d+) +([1-9]\d*)/(\d+)(?![\d.,eE])""")
 private val argumentTokens = Regex("""root\s*\(|[(),;]""", RegexOption.IGNORE_CASE)
 private val bidiControls = Regex("[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]")

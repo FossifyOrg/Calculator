@@ -1,9 +1,9 @@
 package org.fossify.math.ui.calculator
 
 import androidx.compose.ui.text.AnnotatedString
+import org.fossify.math.domain.CalculatorNumberFormatter
 import org.junit.Assert.assertEquals
 import org.junit.Test
-import org.fossify.math.domain.CalculatorNumberFormatter
 
 class CalculatorDisplayTextTest {
     private val us = CalculatorNumberFormatter('.', ',')
@@ -30,7 +30,7 @@ class CalculatorDisplayTextTest {
     fun exponentDigitsAreNotGrouped() {
         assertEquals("1.5E+1234", us.displayExpression("1.5E+1234"))
         assertEquals("2E1234", us.displayExpression("2E1234"))
-        assertEquals("1,000E-1234", us.displayExpression("1000E-1234"))
+        assertEquals("1,000E−1234", us.displayExpression("1000E-1234"))
     }
 
     @Test

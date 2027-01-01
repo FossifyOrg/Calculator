@@ -322,7 +322,7 @@ internal fun CalculatorDisplay(
                             text = result,
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .quickCopy(result.replace(formatter.groupingSeparator.toString(), "")),
+                                .quickCopy(result.forClipboard(formatter.groupingSeparator)),
                             style = supportingStyle,
                             autoSize = supportingAutoSize,
                             overflow = TextOverflow.Ellipsis,
@@ -379,7 +379,7 @@ private fun ResultDetails(
         text = {
             SelectionContainer(Modifier.verticalScroll(rememberScrollState())) {
                 when {
-                    text != null -> Text(text, style = MaterialTheme.typography.titleLarge)
+                    text != null -> Text(text.replace('-', '−'), style = MaterialTheme.typography.titleLarge)
                     result == null -> CircularProgressIndicator()
                     else -> Text(stringResource(R.string.more_digits_unavailable))
                 }
