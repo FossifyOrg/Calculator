@@ -16,13 +16,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Data storage unit converter ([#252])
 
 ### Changed
+- Calculator is now out of beta
 - Redesigned calculator and converter
-- Typing a digit after pressing = starts a new calculation ([#41])
+- Typing a digit after = starts a new calculation ([#41])
 - Clear button now clears the entire input ([#338])
 - Square root now applies to the displayed value ([#267])
-
-### Fixed
-- Rounding errors in chained calculations ([#308])
 
 ## [1.4.0] - 2026-01-30
 ### Added
@@ -111,7 +109,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#267]: https://github.com/FossifyOrg/Calculator/issues/267
 [#268]: https://github.com/FossifyOrg/Calculator/issues/268
 [#293]: https://github.com/FossifyOrg/Calculator/issues/293
-[#308]: https://github.com/FossifyOrg/Calculator/issues/308
 [#338]: https://github.com/FossifyOrg/Calculator/issues/338
 
 [Unreleased]: https://github.com/FossifyOrg/Calculator/compare/1.4.0...HEAD
