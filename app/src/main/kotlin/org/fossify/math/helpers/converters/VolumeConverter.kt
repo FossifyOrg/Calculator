@@ -90,12 +90,12 @@ object VolumeConverter : Converter {
         ),
         LegalCupUS(
             nameResId = R.string.unit_volume_legal_cup_us,
-            symbolResId = R.string.unit_volume_legal_cup_us_symbol,
+            symbolResId = R.string.unit_volume_cup_us_symbol,
             factor = BigDecimal("0.00024"),
         ),
         CustomaryCupUS(
             nameResId = R.string.unit_volume_customary_cup_us,
-            symbolResId = R.string.unit_volume_customary_cup_us_symbol,
+            symbolResId = R.string.unit_volume_cup_us_symbol,
             factor = BigDecimal("0.0002365882365"),
         ),
         GillUS(

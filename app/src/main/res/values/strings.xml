@@ -33,7 +33,7 @@
     <string name="pi_description">Pi</string>
     <string name="eulers_number_description">Euler’s number</string>
     <string name="calculation_timed_out">This calculation is taking too long</string>
-    <string name="legacy_history_number_format">The number format is unclear. Copy the calculation to edit it.</string>
+    <string name="legacy_history_number_format">Unclear number format. Long-press to copy.</string>
     <string name="app_launcher_name">Calculator</string>
     <string name="scientific_calculator">Scientific Calculator</string>
     <string name="unit_converter">Unit converter</string>

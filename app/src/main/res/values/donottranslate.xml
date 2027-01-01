@@ -47,8 +47,7 @@
     <string name="unit_volume_gallon_us_symbol">gal (US)</string>
     <string name="unit_volume_quart_us_symbol">qt (US)</string>
     <string name="unit_volume_pint_us_symbol">pt (US fl)</string>
-    <string name="unit_volume_legal_cup_us_symbol">cup (US)</string>
-    <string name="unit_volume_customary_cup_us_symbol">cup (US)</string>
+    <string name="unit_volume_cup_us_symbol">cup (US)</string>
     <string name="unit_volume_gill_us_symbol">gi (US)</string>
     <string name="unit_volume_fluid_ounce_us_symbol">US fl oz</string>
     <string name="unit_volume_barrel_imperial_symbol">bl (imp)</string>
@@ -76,27 +75,6 @@
     <string name="radians_short">Rad</string>
     <string name="second_functions">2nd</string>
     <string name="hyperbolic_functions">hyp</string>
-
-    <string name="widget_key_all_clear">AC</string>
-    <string name="widget_key_parentheses">( )</string>
-    <string name="widget_key_percent">%</string>
-    <string name="widget_key_divide">÷</string>
-    <string name="widget_key_7">7</string>
-    <string name="widget_key_8">8</string>
-    <string name="widget_key_9">9</string>
-    <string name="widget_key_multiply">×</string>
-    <string name="widget_key_4">4</string>
-    <string name="widget_key_5">5</string>
-    <string name="widget_key_6">6</string>
-    <string name="widget_key_minus">−</string>
-    <string name="widget_key_1">1</string>
-    <string name="widget_key_2">2</string>
-    <string name="widget_key_3">3</string>
-    <string name="widget_key_plus">+</string>
-    <string name="widget_key_0">0</string>
-    <string name="widget_key_decimal">.</string>
-    <string name="widget_key_backspace">⌫</string>
-    <string name="widget_key_equals">=</string>
 
     <string name="unit_temperature_celsius_symbol">°C</string>
     <string name="unit_temperature_fahrenheit_symbol">°F</string>
