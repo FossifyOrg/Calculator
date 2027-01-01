@@ -1,39 +1,22 @@
 package org.fossify.math.databases
 
-import android.content.Context
+import androidx.room.AutoMigration
 import androidx.room.Database
-import androidx.room.Room
 import androidx.room.RoomDatabase
 import org.fossify.math.interfaces.CalculatorDao
+import org.fossify.math.interfaces.CalculatorSessionDao
+import org.fossify.math.models.CalculatorSessionEntity
 import org.fossify.math.models.History
 
-@Database(entities = [History::class], version = 1)
+@Database(
+    entities = [History::class, CalculatorSessionEntity::class],
+    version = 2,
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
+    exportSchema = true,
+)
 abstract class CalculatorDatabase : RoomDatabase() {
 
-    abstract fun CalculatorDao(): CalculatorDao
+    abstract fun calculatorDao(): CalculatorDao
 
-    companion object {
-        private var db: CalculatorDatabase? = null
-
-        fun getInstance(context: Context): CalculatorDatabase {
-            if (db == null) {
-                synchronized(CalculatorDatabase::class) {
-                    if (db == null) {
-                        db = Room.databaseBuilder(
-                            context.applicationContext,
-                            CalculatorDatabase::class.java,
-                            "calculator.db"
-                        )
-                            .build()
-                        db!!.openHelper.setWriteAheadLoggingEnabled(true)
-                    }
-                }
-            }
-            return db!!
-        }
-
-        fun destroyInstance() {
-            db = null
-        }
-    }
+    abstract fun calculatorSessionDao(): CalculatorSessionDao
 }

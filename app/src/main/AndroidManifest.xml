@@ -16,12 +16,13 @@
         android:required="false" />
 
     <application
-        android:name="org.fossify.commons.FossifyApp"
+        android:name="org.fossify.math.App"
         android:allowBackup="true"
         android:appCategory="productivity"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_launcher_name"
         android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
         android:theme="@style/AppTheme">
 
         <activity
@@ -34,17 +35,20 @@
             android:exported="false" />
 
         <activity
-            android:name="org.fossify.math.activities.UnitConverterActivity"
-            android:exported="false" />
+            android:name="org.fossify.math.activities.UnitConverterPickerActivity"
+            android:exported="false"
+            android:label="@string/unit_converter"
+            android:parentActivityName="org.fossify.math.activities.MainActivity" />
 
         <activity
-            android:name="org.fossify.math.activities.UnitConverterPickerActivity"
-            android:exported="false" />
+            android:name="org.fossify.math.activities.UnitConverterActivity"
+            android:exported="false"
+            android:label="@string/unit_converter"
+            android:parentActivityName="org.fossify.math.activities.UnitConverterPickerActivity" />
 
         <activity
             android:name="org.fossify.math.activities.WidgetConfigureActivity"
             android:exported="true"
-            android:screenOrientation="portrait"
             android:theme="@style/MyWidgetConfigTheme">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
@@ -90,6 +94,10 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/widget_info" />
         </receiver>
+
+        <receiver
+            android:name="org.fossify.math.helpers.WidgetButtonReceiver"
+            android:exported="false" />
 
         <receiver
             android:name="org.fossify.math.receivers.LocaleChangeReceiver"

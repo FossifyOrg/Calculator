@@ -1,7 +1,8 @@
+import dev.detekt.gradle.Detekt
+import dev.detekt.gradle.DetektCreateBaselineTask
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
-import org.jetbrains.kotlin.konan.properties.Properties
-import java.io.FileInputStream
+import java.util.Properties
 
 plugins {
     alias(libs.plugins.android)
@@ -13,7 +14,7 @@ plugins {
 val keystorePropertiesFile: File = rootProject.file("keystore.properties")
 val keystoreProperties = Properties()
 if (keystorePropertiesFile.exists()) {
-    keystoreProperties.load(FileInputStream(keystorePropertiesFile))
+    keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
 }
 
 fun hasSigningVars(): Boolean {
@@ -80,7 +81,6 @@ android {
     }
 
     buildFeatures {
-        viewBinding = true
         compose = true
         buildConfig = true
     }
@@ -113,9 +113,7 @@ android {
         )
         compilerOptions.freeCompilerArgs.set(
             listOf(
-                "-opt-in=kotlin.RequiresOptIn",
                 "-opt-in=androidx.compose.material3.ExperimentalMaterial3Api",
-                "-opt-in=androidx.compose.material.ExperimentalMaterialApi",
                 "-opt-in=androidx.compose.foundation.ExperimentalFoundationApi"
             )
         )
@@ -149,16 +147,24 @@ detekt {
     allRules = false
 }
 
+tasks.withType<Detekt>().configureEach { jvmTarget = libs.versions.app.build.kotlinJVMTarget.get() }
+tasks.withType<DetektCreateBaselineTask>().configureEach { jvmTarget = libs.versions.app.build.kotlinJVMTarget.get() }
+
 dependencies {
-    implementation(libs.fossify.commons)
-    implementation(libs.auto.fit.text.view)
-    implementation(libs.evalex)
+    implementation(libs.fossify.exactmath)
+    implementation(libs.fossify.commons) {
+        exclude(group = "androidx.test", module = "core")
+        exclude(group = "androidx.test", module = "core-ktx")
+        exclude(group = "com.github.aritraroy.patternLockView", module = "patternlockview-reactive")
+    }
     implementation(libs.bundles.lifecycle)
     implementation(libs.bundles.compose)
     debugImplementation(libs.bundles.compose.preview)
 
     implementation(libs.bundles.room)
     ksp(libs.androidx.room.compiler)
+
+    testImplementation(libs.junit)
 
     detektPlugins(libs.compose.detekt)
 }

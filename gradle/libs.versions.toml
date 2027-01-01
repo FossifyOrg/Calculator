@@ -4,24 +4,24 @@ kotlin = "2.4.21"
 #KSP
 ksp = "2.3.15"
 #Detekt
-detekt = "1.23.8"
-detektCompose = "0.4.28"
+detekt = "2.0.0-alpha.6"
+detektCompose = "0.6.4"
 #Androidx
 androidx-customView = "1.2.0"
 androidx-customViewPooling = "1.1.0"
 androidx-lifecycle = "2.10.0"
 #Compose
 composeActivity = "1.13.0"
-compose = "1.7.8"
+compose = "1.11.2"
 composeMaterial3 = "1.4.0"
-#AutoFitTextView
-autofittextview = "0.2.1"
-#EvalEx
-evalex = "3.7.0"
+composeMaterialIcons = "1.7.8"
 #Room
 room = "2.8.5"
+#Tests
+junit = "4.13.2"
 #Fossify
 commons = "7.1.4"
+exactmath = "1.0.0"
 #Gradle
 gradlePlugins-agp = "9.5.3"
 #build
@@ -44,23 +44,22 @@ androidx-lifecycle-compose = { module = "androidx.lifecycle:lifecycle-runtime-co
 androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
 androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
 androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+#Tests
+junit = { module = "junit:junit", version.ref = "junit" }
 #Compose
 compose-detekt = { module = "io.nlopez.compose.rules:detekt", version.ref = "detektCompose" }
 compose-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "compose" }
 compose-material3 = { module = "androidx.compose.material3:material3", version.ref = "composeMaterial3" }
-compose-material-icons = { module = "androidx.compose.material:material-icons-extended", version.ref = "compose" }
+compose-material-icons = { module = "androidx.compose.material:material-icons-extended", version.ref = "composeMaterialIcons" }
 compose-animation = { module = "androidx.compose.animation:animation", version.ref = "compose" }
 compose-activity = { module = "androidx.activity:activity-compose", version.ref = "composeActivity" }
 compose-ui = { module = "androidx.compose.ui:ui", version.ref = "compose" }
 compose-runtime = { module = "androidx.compose.runtime:runtime", version.ref = "compose" }
 compose-uiTooling-debug = { module = "androidx.compose.ui:ui-tooling", version.ref = "compose" }
 compose-uiTooling-preview = { module = "androidx.compose.ui:ui-tooling-preview", version.ref = "compose" }
-#UI
-auto-fit-text-view = { module = "me.grantland:autofittextview", version.ref = "autofittextview" }
 #Fossify
 fossify-commons = { module = "org.fossify:commons", version.ref = "commons" }
-#EvalEx
-evalex = { module = "com.ezylang:EvalEx", version.ref = "evalex" }
+fossify-exactmath = { module = "org.fossify:exact-math", version.ref = "exactmath" }
 [bundles]
 compose = [
     "compose-activity",
@@ -91,4 +90,4 @@ lifecycle = [
 android = { id = "com.android.application", version.ref = "gradlePlugins-agp" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
-detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
+detekt = { id = "dev.detekt", version.ref = "detekt" }

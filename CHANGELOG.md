@@ -5,6 +5,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+- Operator precedence and parentheses ([#7])
+- Scientific functions ([#24])
+- Memory functions ([#268])
+- Optional live results as you type ([#33])
+- Backspace button ([#293])
+- Ability to paste and edit formulas ([#28])
+- Keyboard and numpad support ([#134])
+- Data storage unit converter ([#252])
+
+### Changed
+- Calculator is now out of beta
+- Redesigned calculator and converter
+- Typing a digit after = starts a new calculation ([#41])
+- Clear button now clears the entire input ([#338])
+- Square root now applies to the displayed value ([#267])
 
 ## [1.4.0] - 2026-01-30
 ### Added
@@ -76,13 +92,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initial release
 
 [#6]: https://github.com/FossifyOrg/Calculator/issues/6
+[#7]: https://github.com/FossifyOrg/Calculator/issues/7
+[#24]: https://github.com/FossifyOrg/Calculator/issues/24
+[#28]: https://github.com/FossifyOrg/Calculator/issues/28
 [#31]: https://github.com/FossifyOrg/Calculator/issues/31
+[#33]: https://github.com/FossifyOrg/Calculator/issues/33
+[#41]: https://github.com/FossifyOrg/Calculator/issues/41
 [#44]: https://github.com/FossifyOrg/Calculator/issues/44
 [#64]: https://github.com/FossifyOrg/Calculator/issues/64
+[#134]: https://github.com/FossifyOrg/Calculator/issues/134
 [#160]: https://github.com/FossifyOrg/Calculator/issues/160
 [#190]: https://github.com/FossifyOrg/Calculator/issues/190
 [#191]: https://github.com/FossifyOrg/Calculator/issues/191
 [#192]: https://github.com/FossifyOrg/Calculator/issues/192
+[#252]: https://github.com/FossifyOrg/Calculator/issues/252
+[#267]: https://github.com/FossifyOrg/Calculator/issues/267
+[#268]: https://github.com/FossifyOrg/Calculator/issues/268
+[#293]: https://github.com/FossifyOrg/Calculator/issues/293
+[#338]: https://github.com/FossifyOrg/Calculator/issues/338
 
 [Unreleased]: https://github.com/FossifyOrg/Calculator/compare/1.4.0...HEAD
 [1.4.0]: https://github.com/FossifyOrg/Calculator/compare/1.3.0...1.4.0
