@@ -348,9 +348,7 @@ private fun ConverterValuePanel(
                         BasicTextField(
                             value = editorValue,
                             onValueChange = { proposed ->
-                                val text = canonicalizeConverterEditorInput(
-                                    proposed.text, formatter.decimalSeparator, formatter.groupingSeparator,
-                                )
+                                val text = canonicalizeConverterEditorInput(proposed.text, formatter)
                                 val canonical = proposed.canonicalized(text, formatter.decimalSeparator)
                                 onValueChange(
                                     canonical.text,

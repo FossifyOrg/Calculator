@@ -1,31 +1,33 @@
 package org.fossify.math.domain
 
+internal val dotDecimalFormat = CalculatorNumberFormatter('.', ',')
+
 internal fun canonicalizeLocalizedNumberSeparators(
     value: String,
-    decimalSeparator: Char,
-    groupingSeparator: Char,
+    format: CalculatorNumberFormatter,
 ): String = buildString(value.length) {
+    val allowDotDecimal = format.decimalSeparator != '.' && format.groupingSeparator.isGroupingSpace()
     val text = value.replace(bidiControls, "").withRootSeparators()
     var index = 0
     while (index < text.length) {
-        if (!text.isNumberStart(index, decimalSeparator, groupingSeparator)) {
+        if (!text.isNumberStart(index, format)) {
             append(text[index])
             index++
             continue
         }
 
         val start = index
-        index = text.numberEnd(start, decimalSeparator, groupingSeparator)
+        index = text.numberEnd(start, format)
         val token = text.substring(start, index)
         val mixed = if (' ' in token) mixedFraction.matchAt(text, start) else null
         if (mixed != null && mixed.isProperFraction()) {
             val (whole, numerator, denominator) = mixed.destructured
             append("($whole+$numerator/$denominator)")
             index = mixed.range.last + 1
-        } else if ('.' in token && (',' in token || groupingSeparator.isGroupingSpace())) {
-            append(token.canonicalizeNumberToken('.', ','))
+        } else if ('.' in token && (',' in token || allowDotDecimal)) {
+            append(token.canonicalizeNumberToken(dotDecimalFormat))
         } else {
-            append(token.canonicalizeNumberToken(decimalSeparator, groupingSeparator))
+            append(token.canonicalizeNumberToken(format))
         }
     }
 }
@@ -35,22 +37,14 @@ private fun MatchResult.isProperFraction(): Boolean {
     return numerator.toBigInteger() < denominator.toBigInteger()
 }
 
-private fun String.isNumberStart(
-    index: Int,
-    decimalSeparator: Char,
-    groupingSeparator: Char,
-): Boolean {
+private fun String.isNumberStart(index: Int, format: CalculatorNumberFormatter): Boolean {
     val character = this[index]
-    return character.isDigit() ||
-            (character == decimalSeparator || character == groupingSeparator && !character.isGroupingSpace()) &&
-            getOrNull(index + 1)?.isDigit() == true
+    val separator = character == format.decimalSeparator ||
+            character == format.groupingSeparator && !character.isGroupingSpace()
+    return character.isDigit() || separator && getOrNull(index + 1)?.isDigit() == true
 }
 
-private fun String.numberEnd(
-    start: Int,
-    decimalSeparator: Char,
-    groupingSeparator: Char,
-): Int {
+private fun String.numberEnd(start: Int, format: CalculatorNumberFormatter): Int {
     var end = start
     while (end < length) {
         val character = this[end]
@@ -58,7 +52,7 @@ private fun String.numberEnd(
             character.isGroupingSpace() && getOrNull(end + 1)?.isDigit() != true -> return end
             character.isGroupingSpace() -> end++
             character.isDigit() || character in ".," ||
-                    character == decimalSeparator || character == groupingSeparator -> end++
+                    character == format.decimalSeparator || character == format.groupingSeparator -> end++
 
             else -> return end
         }
@@ -66,13 +60,13 @@ private fun String.numberEnd(
     return end
 }
 
-private fun String.canonicalizeNumberToken(decimalSeparator: Char, groupingSeparator: Char): String {
+private fun String.canonicalizeNumberToken(format: CalculatorNumberFormatter): String {
     if (all(Char::isDigit)) return this
-    val foreign = usesForeignDecimal(decimalSeparator, groupingSeparator)
-    val decimal = if (foreign) groupingSeparator else decimalSeparator
-    val grouping = if (foreign) decimalSeparator else groupingSeparator
+    val foreign = usesForeignDecimal(format.decimalSeparator, format.groupingSeparator)
+    val decimal = if (foreign) format.groupingSeparator else format.decimalSeparator
+    val grouping = if (foreign) format.decimalSeparator else format.groupingSeparator
     val groups = substringBefore(decimal).split(grouping, ' ', '\u00A0', '\u202F')
-    if (groups.size > 1 && !groups.isGroupedInteger()) return this
+    if (groups.size > 1 && !groups.isGroupedInteger(format.primaryGrouping)) return this
     val integer = groups.joinToString("")
     return if (decimal in this) integer + "." + substringAfter(decimal) else integer
 }
@@ -85,13 +79,15 @@ private fun String.usesForeignDecimal(decimalSeparator: Char, groupingSeparator:
     if (nativeDecimal >= 0) {
         return decimalSeparator in ".," && separator > nativeDecimal && separator != lastIndex
     }
-    return separator !in 1..GROUPING_DIGITS || take(separator).all { it == '0' } ||
-            lastIndex - separator != GROUPING_DIGITS
+    return separator !in 1..DEFAULT_GROUPING_SIZE || take(separator).all { it == '0' } ||
+            lastIndex - separator != DEFAULT_GROUPING_SIZE
 }
 
-private fun List<String>.isGroupedInteger(): Boolean {
-    val width = if (size > 2) this[1].length else GROUPING_DIGITS
-    return width in 2..GROUPING_DIGITS && first().length in 1..width && last().length == GROUPING_DIGITS &&
+private fun List<String>.isGroupedInteger(localGrouping: Int): Boolean {
+    val primary = last().length
+    if (primary != localGrouping && primary != DEFAULT_GROUPING_SIZE) return false
+    val width = if (size > 2) this[1].length else primary
+    return width in 2..primary && first().length in 1..width &&
             (1 until lastIndex).all { this[it].length == width }
 }
 
@@ -127,4 +123,3 @@ internal fun String.withRootSeparators(): String {
 private val mixedFraction = Regex("""(\d+) +([1-9]\d*)/(\d+)(?![\d.,eE])""")
 private val argumentTokens = Regex("""root\s*\(|[(),;]""", RegexOption.IGNORE_CASE)
 private val bidiControls = Regex("[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]")
-private const val GROUPING_DIGITS = 3

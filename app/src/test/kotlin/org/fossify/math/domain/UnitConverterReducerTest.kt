@@ -50,7 +50,7 @@ class UnitConverterReducerTest {
 
     @Test
     fun converterAcceptsLocalizedAndForeignDecimals() {
-        fun german(input: String) = canonicalizeConverterEditorInput(input, ',', '.')
+        fun german(input: String) = canonicalizeConverterEditorInput(input, CalculatorNumberFormatter(',', '.'))
 
         assertEquals("1234.56", canonicalizeConverterEditorInput("1.234,56"))
         assertEquals("1234.56", german("1,234.56"))
@@ -60,7 +60,8 @@ class UnitConverterReducerTest {
         assertEquals("0.123", german("0.123"))
         assertEquals("1234.567", german("1234.567"))
         assertEquals("1234567.89", german("12,34,567.89"))
-        assertEquals("-1234.5", canonicalizeConverterEditorInput("\u061C-1\u202F234,5", ',', '\u202F'))
+        val french = CalculatorNumberFormatter(',', '\u202F')
+        assertEquals("-1234.5", canonicalizeConverterEditorInput("\u061C-1\u202F234,5", french))
         assertEquals("2×3÷4×5", canonicalizeConverterEditorInput("2*3/4x5"))
         val mixed = reducer.initialState(value = canonicalizeConverterEditorInput("1 1/2"))
         assertEquals("1500", reducer.evaluate(mixed).output)

@@ -14,7 +14,6 @@
     <ID>CyclomaticComplexMethod:ExpressionEngine.kt:private fun Expr.inAngleUnit: String</ID>
     <ID>LoopWithTooManyJumpStatements:CalculatorDisplayText.kt:while</ID>
     <ID>MagicNumber:CalculatorDisplayText.kt:3</ID>
-    <ID>MagicNumber:CalculatorNumberFormatter.kt:CalculatorNumberFormatter$3</ID>
     <ID>MagicNumber:CalculatorReducer.kt:CalculatorReducer$9</ID>
     <ID>MagicNumber:ExpressionEngine.kt:Evaluator$3</ID>
     <ID>ReturnCount:ExpressionEngine.kt:Parser$private fun parseIdentifier: Expr</ID>

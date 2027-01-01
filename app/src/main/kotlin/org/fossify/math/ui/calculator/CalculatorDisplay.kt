@@ -214,9 +214,7 @@ internal fun CalculatorDisplay(
                             value = editorValue,
                             onValueChange = { proposed ->
                                 val text = if (proposed.text == editorValue.text) state.expression else {
-                                    canonicalizeExternalExpression(
-                                        proposed.text, formatter.decimalSeparator, formatter.groupingSeparator,
-                                    )
+                                    canonicalizeExternalExpression(proposed.text, formatter)
                                 }
                                 val canonical = proposed.canonicalized(text, formatter.decimalSeparator)
                                 onAction(

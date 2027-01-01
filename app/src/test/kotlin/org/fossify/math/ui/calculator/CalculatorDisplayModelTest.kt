@@ -1,6 +1,5 @@
 package org.fossify.math.ui.calculator
 
-import java.util.Locale
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
@@ -10,7 +9,7 @@ import org.fossify.math.domain.CalculatorReducer
 
 class CalculatorDisplayModelTest {
     private val reducer = CalculatorReducer()
-    private val formatter = CalculatorNumberFormatter(Locale.US)
+    private val formatter = CalculatorNumberFormatter('.', ',')
 
     @Test
     fun disabledLiveResultsStillPromoteTheFinalResult() {
@@ -50,7 +49,7 @@ class CalculatorDisplayModelTest {
 
     @Test
     fun expressionIsGroupedAndLocalizedLikeThePreview() {
-        val german = CalculatorNumberFormatter(Locale.GERMANY)
+        val german = CalculatorNumberFormatter(',', '.')
         val display = calculatorDisplayModel(typed("1234.5×2"), german, showLiveResult = true)
 
         assertEquals("1.234,5×2", display.primaryText)

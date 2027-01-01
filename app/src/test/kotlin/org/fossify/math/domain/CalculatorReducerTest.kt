@@ -586,7 +586,7 @@ class CalculatorReducerTest {
 
     @Test
     fun clipboardNormalizationPreservesNumbersAndExpressionBoundaries() {
-        fun german(input: String) = canonicalizeExternalExpression(input, ',', '.')
+        fun german(input: String) = canonicalizeExternalExpression(input, CalculatorNumberFormatter(',', '.'))
 
         assertNull(reducer.initialState(canonicalizeExternalExpression("12\n34")).resultText)
         assertNull(reducer.initialState(canonicalizeExternalExpression("12\t34")).resultText)
@@ -595,7 +595,7 @@ class CalculatorReducerTest {
         assertEquals("1234÷2", canonicalizeExternalExpression("1 234/2"))
         assertEquals("1000÷2", canonicalizeExternalExpression("1 000/2"))
         assertNull(reducer.initialState(canonicalizeExternalExpression("1,2,3")).resultText)
-        assertEquals("−1.25", canonicalizeExternalExpression("\u061C-1٫25", '٫', '٬'))
+        assertEquals("−1.25", canonicalizeExternalExpression("\u061C-1٫25", CalculatorNumberFormatter('٫', '٬')))
         assertEquals("1234.56", canonicalizeExternalExpression("1.234,56"))
         assertEquals("1234.5", canonicalizeExternalExpression("1234,5"))
         assertEquals("1234.5×sin(30)", canonicalizeExternalExpression("1 234.5 x sin(30)"))
@@ -605,8 +605,11 @@ class CalculatorReducerTest {
         assertEquals("1234.56", german("1,234.56"))
         assertEquals("1234.5×2", german("1.234,5 x 2"))
         assertEquals("root(81.5;2)", german("root(81,5; 2)"))
-        assertEquals("1234.56", canonicalizeExternalExpression("1,234.56", ',', '\u202F'))
-        assertEquals("1234.56", canonicalizeExternalExpression("1.234,56", ',', '\u202F'))
+        val french = CalculatorNumberFormatter(',', '\u202F')
+        assertEquals("1234.56", canonicalizeExternalExpression("1,234.56", french))
+        assertEquals("1234.56", canonicalizeExternalExpression("1.234,56", french))
+        val pairs = CalculatorNumberFormatter('.', '\u00A0', primaryGrouping = 2)
+        assertEquals("123456.7", canonicalizeExternalExpression("12\u00A034\u00A056.7", pairs))
         assertEquals("1234.5 + 0.25", german("1234.5 + 0,25"))
         assertEquals("0.123", german("0.123"))
         assertEquals("1234.567", german("1234.567"))

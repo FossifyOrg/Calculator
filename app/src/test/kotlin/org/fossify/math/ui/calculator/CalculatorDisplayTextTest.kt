@@ -1,20 +1,22 @@
 package org.fossify.math.ui.calculator
 
 import androidx.compose.ui.text.AnnotatedString
-import java.util.Locale
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.fossify.math.domain.CalculatorNumberFormatter
 
 class CalculatorDisplayTextTest {
-    private val us = CalculatorNumberFormatter(Locale.US)
-    private val germany = CalculatorNumberFormatter(Locale.GERMANY)
+    private val us = CalculatorNumberFormatter('.', ',')
+    private val germany = CalculatorNumberFormatter(',', '.')
 
     @Test
-    fun indianGroupingMatchesBetweenEditorAndResult() {
-        val formatter = CalculatorNumberFormatter(Locale.forLanguageTag("en-IN"))
+    fun secondaryGroupingMatchesBetweenEditorAndResult() {
+        val formatter = CalculatorNumberFormatter('.', ',', secondaryGrouping = 2)
         assertEquals("1,23,45,678.9", formatter.displayExpression("12345678.9"))
+        assertEquals("১,২৩,৪৫,৬৭৮.৯", formatter.displayExpression("১২৩৪৫৬৭৮.৯"))
         assertEquals("−1,23,45,678.9+1,000", formatter.displayExpression("−12345678.9+1000"))
+        val editor = formatter.expressionVisualTransformation().filter(AnnotatedString("12345678.9"))
+        assertEquals("1,23,45,678.9", editor.text.text)
     }
 
     @Test

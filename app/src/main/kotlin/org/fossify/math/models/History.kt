@@ -5,6 +5,7 @@ import androidx.room.Entity
 import androidx.room.Index
 import androidx.room.PrimaryKey
 import org.fossify.math.domain.AngleUnit
+import org.fossify.math.domain.CalculatorNumberFormatter
 import org.fossify.math.domain.canonicalizeExternalExpression
 
 @Entity(tableName = "history", indices = [(Index(value = ["id"], unique = true))])
@@ -27,9 +28,9 @@ val History.trigAngleUnit: AngleUnit?
     get() = angleUnit?.takeIf { trigFunction.containsMatchIn(formula) }
 
 private fun String.legacyCanonicalOrNull(): String? {
-    if ('٫' in this || '٬' in this) return canonicalizeExternalExpression(this, '٫', '٬')
+    if ('٫' in this || '٬' in this) return canonicalizeExternalExpression(this, CalculatorNumberFormatter('٫', '٬'))
     val text = replace('’', ' ').replace('\'', ' ')
-    val dotDecimal = canonicalizeExternalExpression(text, '.', ',')
-    val commaDecimal = canonicalizeExternalExpression(text, ',', '.')
+    val dotDecimal = canonicalizeExternalExpression(text)
+    val commaDecimal = canonicalizeExternalExpression(text, CalculatorNumberFormatter(',', '.'))
     return dotDecimal.takeIf { it == commaDecimal }
 }

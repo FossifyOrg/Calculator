@@ -57,7 +57,7 @@ internal object CalculatorWidget {
     private fun display(context: Context, state: CalculatorState, interactive: Boolean): RemoteViews {
         val useEnglish = !isTiramisuPlus() && context.appContainer.config.useEnglish
         val locale = if (useEnglish) Locale.ENGLISH else context.resources.configuration.locales[0]
-        val formatter = CalculatorNumberFormatter(locale)
+        val formatter = CalculatorNumberFormatter.forLocale(locale)
         val views = RemoteViews(context.packageName, R.layout.widget)
         views.setTextViewText(R.id.btn_decimal, formatter.decimalSeparator.toString())
         val formula = formatter.displayExpression(state.widgetFormula)

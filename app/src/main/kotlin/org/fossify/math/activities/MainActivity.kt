@@ -50,7 +50,7 @@ class MainActivity : SimpleActivity() {
                 )
                 val configuration = LocalConfiguration.current
                 val formatter = remember(configuration.locales[0]) {
-                    CalculatorNumberFormatter(configuration.locales[0])
+                    CalculatorNumberFormatter.forLocale(configuration.locales[0])
                 }
                 var showHistory by rememberSaveable { mutableStateOf(false) }
                 val history by (if (showHistory) calculator.history else emptyFlow())

@@ -70,4 +70,4 @@ private fun String.continuesExponentOrName(numberStart: Int): Boolean {
     return (marker == 'e' || marker == 'E') && getOrNull(numberStart - 3)?.isNumberCharacter() == true
 }
 
-private fun Char.isNumberCharacter() = this in '0'..'9' || this == '.'
+private fun Char.isNumberCharacter() = isDigit() || this == '.'

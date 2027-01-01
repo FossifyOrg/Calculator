@@ -29,7 +29,7 @@ class UnitConverterActivity : SimpleActivity() {
                     .collectAsStateWithLifecycle(preferences.vibrateOnButtonPress)
                 val configuration = LocalConfiguration.current
                 val formatter = remember(configuration.locales[0]) {
-                    CalculatorNumberFormatter(configuration.locales[0])
+                    CalculatorNumberFormatter.forLocale(configuration.locales[0])
                 }
                 UnitConverterScreen(
                     state = state,

@@ -168,8 +168,5 @@ private fun EvaluationError.converterError() = when (this) {
     else -> ConverterError.INVALID_NUMBER
 }
 
-fun canonicalizeConverterEditorInput(
-    value: String,
-    decimalSeparator: Char = '.',
-    groupingSeparator: Char = ',',
-): String = canonicalizeExternalExpression(value, decimalSeparator, groupingSeparator).replace('−', '-')
+fun canonicalizeConverterEditorInput(value: String, format: CalculatorNumberFormatter = dotDecimalFormat): String =
+    canonicalizeExternalExpression(value, format).replace('−', '-')

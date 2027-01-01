@@ -4,13 +4,15 @@ import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.input.TextFieldValue
 import org.junit.Assert.assertEquals
 import org.junit.Test
+import org.fossify.math.domain.CalculatorNumberFormatter
 import org.fossify.math.domain.canonicalizeExternalExpression
 
 class LocaleTextFieldTest {
     @Test
     fun canonicalizationRemapsSelectionAfterGroupingIsRemoved() {
         val paste = TextFieldValue("1.234,5", TextRange(7))
-        val result = paste.canonicalized(canonicalizeExternalExpression(paste.text, ',', '.'), ',')
+        val german = CalculatorNumberFormatter(',', '.')
+        val result = paste.canonicalized(canonicalizeExternalExpression(paste.text, german), german.decimalSeparator)
 
         assertEquals("1234.5", result.text)
         assertEquals(TextRange(6), result.selection)

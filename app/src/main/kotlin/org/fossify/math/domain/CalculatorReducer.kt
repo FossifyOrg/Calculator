@@ -548,13 +548,9 @@ private fun CalculatorState.withoutEvaluation(): CalculatorState = copy(
     continuationAngleUnit = null,
 )
 
-fun canonicalizeExternalExpression(
-    value: String,
-    decimalSeparator: Char = '.',
-    groupingSeparator: Char = ',',
-): String {
+fun canonicalizeExternalExpression(value: String, format: CalculatorNumberFormatter = dotDecimalFormat): String {
     val text = value.trim().removePrefix("=").trim()
-    val result = canonicalizeLocalizedNumberSeparators(text, decimalSeparator, groupingSeparator)
+    val result = canonicalizeLocalizedNumberSeparators(text, format)
     return canonicalizeTypedExpression(result)
 }
 
