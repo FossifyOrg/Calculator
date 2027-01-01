@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Operator precedence and parentheses ([#7])
 - Scientific functions ([#24])
 - Memory functions ([#268])
-- Live results as you type ([#33])
+- Option to show live results as you type ([#33])
 - Backspace button ([#293])
 - Ability to paste and edit formulas ([#28])
 - Keyboard and numpad support ([#134])
