@@ -16,6 +16,7 @@ import org.fossify.commons.compose.extensions.enableEdgeToEdgeSimple
 import org.fossify.commons.extensions.checkAppIconColor
 import org.fossify.commons.extensions.launchMoreAppsFromUsIntent
 import org.fossify.commons.extensions.toast
+import org.fossify.commons.helpers.LICENSE_EXACT_MATH
 import org.fossify.commons.models.FAQItem
 import org.fossify.math.BuildConfig
 import org.fossify.math.R
@@ -144,7 +145,7 @@ class MainActivity : SimpleActivity() {
         }
         startAboutActivity(
             appNameId = R.string.app_name,
-            licenseMask = 0,
+            licenseMask = LICENSE_EXACT_MATH,
             versionName = BuildConfig.VERSION_NAME,
             faqItems = faqItems,
             showFAQBeforeMail = true,

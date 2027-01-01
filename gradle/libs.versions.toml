@@ -20,7 +20,7 @@ room = "2.8.5"
 #Tests
 junit = "4.13.2"
 #Fossify
-commons = "7.1.4"
+commons = "7.2.0"
 exactmath = "1.0.0"
 #Gradle
 gradlePlugins-agp = "9.5.3"
