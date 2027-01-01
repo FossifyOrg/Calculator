@@ -410,10 +410,7 @@ internal fun calculatorDisplayModel(
     formatter: CalculatorNumberFormatter,
     showLiveResult: Boolean,
 ): CalculatorDisplayModel {
-    val primaryText = state.expression
-        .takeIf(String::isNotEmpty)
-        ?.let(formatter::displayExpression)
-        ?: "0"
+    val primaryText = formatter.displayExpression(state.expression.ifEmpty { "0" })
     val supportingResult = state.preview
         ?.takeIf {
             state.error == null && showLiveResult && !state.justEvaluated && !state.expression.isPlainCalculatorNumber()

@@ -11,6 +11,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import org.fossify.math.di.appContainer
+import org.fossify.math.ui.widget.WidgetAppearanceState
 
 class MyWidgetProvider : AppWidgetProvider() {
     override fun onUpdate(
@@ -19,7 +20,12 @@ class MyWidgetProvider : AppWidgetProvider() {
         appWidgetIds: IntArray,
     ) {
         runWidgetUpdate {
-            CalculatorWidget.update(context, context.appContainer.calculator.widgetState())
+            val container = context.appContainer
+            val state = container.calculator.widgetState()
+            val config = container.config
+            val appearance = WidgetAppearanceState(config.widgetBgColor, config.widgetTextColor)
+            val views = CalculatorWidget.create(context, state, appearance, interactive = true)
+            appWidgetManager.updateAppWidget(appWidgetIds, views)
         }
     }
 }

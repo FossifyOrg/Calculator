@@ -37,7 +37,7 @@ class AppContainer(context: Context) {
                 session.state.distinctUntilChanged { old, new ->
                     old.widgetFormula == new.widgetFormula && old.justEvaluated == new.justEvaluated &&
                             old.preview?.value == new.preview?.value && old.error == new.error
-                }.collect { CalculatorWidget.update(appContext, it, displayOnly = true) }
+                }.collect { CalculatorWidget.updateDisplay(appContext, it) }
             }
         }
     }

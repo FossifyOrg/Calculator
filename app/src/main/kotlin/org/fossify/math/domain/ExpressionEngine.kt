@@ -291,7 +291,7 @@ private class Evaluator(private val angleUnit: AngleUnit) {
 
     private fun root(value: UnifiedReal, degree: Int): UnifiedReal {
         if (degree == 0) throw DomainProblem(EvaluationError.INVALID_ROOT_DEGREE)
-        if (degree == Int.MIN_VALUE || kotlin.math.abs(degree) > MAX_DECIMAL_EXPONENT) {
+        if (degree !in -MAX_DECIMAL_EXPONENT..MAX_DECIMAL_EXPONENT) {
             throw DomainProblem(EvaluationError.RESULT_TOO_LARGE)
         }
         val sign = value.signum()
@@ -666,10 +666,7 @@ private class Lexer(private val input: String) {
 
         if (index < input.length && (input[index] == 'e' || input[index] == 'E')) {
             var exponentEnd = index + 1
-            if (
-                exponentEnd < input.length &&
-                input[exponentEnd] in charArrayOf('+', '-', '−')
-            ) {
+            if (exponentEnd < input.length && input[exponentEnd] in "+-−") {
                 exponentEnd++
             }
             val exponentStart = exponentEnd
@@ -689,7 +686,7 @@ private class Lexer(private val input: String) {
         val start = index
         while (
             index < input.length &&
-            (input[index].isLetterOrDigit() || input[index] in charArrayOf('₂', '⁻', '¹'))
+            (input[index].isLetterOrDigit() || input[index] in "₂⁻¹")
         ) {
             index++
         }

@@ -62,7 +62,7 @@ class SettingsActivity : SimpleActivity() {
                         updateWidgets()
                         AppCompatDelegate.setApplicationLocales(
                             if (isChecked) {
-                                LocaleListCompat.forLanguageTags(Locale.ENGLISH.toLanguageTag())
+                                LocaleListCompat.create(Locale.ENGLISH)
                             } else {
                                 LocaleListCompat.getEmptyLocaleList()
                             }

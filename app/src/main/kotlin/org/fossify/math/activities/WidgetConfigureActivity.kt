@@ -92,11 +92,7 @@ class WidgetConfigureActivity : SimpleActivity() {
     }
 
     private fun pickBackgroundColor() {
-        val current = Color.rgb(
-            Color.red(appearance.backgroundColor),
-            Color.green(appearance.backgroundColor),
-            Color.blue(appearance.backgroundColor),
-        )
+        val current = ColorUtils.setAlphaComponent(appearance.backgroundColor, MAX_COLOR_ALPHA)
         ColorPickerDialog(this, current) { accepted, color ->
             if (accepted) {
                 appearance = appearance.copy(

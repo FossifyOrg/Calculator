@@ -25,17 +25,11 @@ internal val CalculatorState.widgetFormula: String
     get() = lastEquation ?: expression
 
 internal object CalculatorWidget {
-    fun update(context: Context, state: CalculatorState, displayOnly: Boolean = false) {
+    fun updateDisplay(context: Context, state: CalculatorState) {
         val manager = context.getSystemService(AppWidgetManager::class.java) ?: return
         val ids = manager.getAppWidgetIds(ComponentName(context, MyWidgetProvider::class.java))
         if (ids.isEmpty()) return
-        if (displayOnly) {
-            manager.partiallyUpdateAppWidget(ids, display(context, state, interactive = true))
-            return
-        }
-        val config = context.appContainer.config
-        val appearance = WidgetAppearanceState(config.widgetBgColor, config.widgetTextColor)
-        manager.updateAppWidget(ids, create(context, state, appearance, interactive = true))
+        manager.partiallyUpdateAppWidget(ids, display(context, state, interactive = true))
     }
 
     fun create(

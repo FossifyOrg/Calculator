@@ -498,11 +498,7 @@ class CalculatorReducer {
         if (replacement == ")" && selection.isCollapsed && state.expression.getOrNull(selection.min) == ')') {
             return state.copy(selection = TextSelection(selection.min + 1))
         }
-        val expression = buildString {
-            append(state.expression, 0, selection.min)
-            append(replacement)
-            append(state.expression, selection.max, state.expression.length)
-        }
+        val expression = state.expression.replaceRange(selection.min, selection.max, replacement)
         return edit(state, expression, TextSelection(selection.min + replacement.length))
     }
 
@@ -661,7 +657,7 @@ private fun CalculatorState.targetOperandRange(includeLoneSign: Boolean = false)
             expression.isExponentSign(index) -> false
             character == '(' && depth == 0 -> true
             character == ';' && depth == 0 -> true
-            character in charArrayOf('+', '×', '÷', '^') && depth == 0 -> true
+            character in "+×÷^" && depth == 0 -> true
             character.isMinus() && depth == 0 && index > 0 &&
                     !expression[index - 1].isBinaryOperator() && expression[index - 1] !in "(;" -> true
 
@@ -680,8 +676,8 @@ private fun CalculatorState.targetOperandRange(includeLoneSign: Boolean = false)
 }
 
 private fun String.isExponentSign(index: Int): Boolean {
-    return index >= 2 && index < lastIndex && this[index] in charArrayOf('+', '-', '−') &&
-            this[index - 1] in charArrayOf('e', 'E') && this[index - 2].isDigit() && this[index + 1].isDigit()
+    return index in 2..<lastIndex && this[index] in "+-−" &&
+            this[index - 1] in "eE" && this[index - 2].isDigit() && this[index + 1].isDigit()
 }
 
 private fun String.currentNumberRange(cursor: Int): IntRange? {
