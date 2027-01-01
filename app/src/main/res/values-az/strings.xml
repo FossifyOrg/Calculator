@@ -3,14 +3,11 @@
     <string name="app_launcher_name">Kalkulyator</string>
     <string name="formula_divide_by_zero_error">Səhv: sıfıra bölünmə</string>
     <string name="vibrate_on_button_press">Düyməyə basdıqda titrə</string>
-    <string name="faq_1_title">C (Sil) düyməsi necə işləyir?</string>
-    <string name="faq_1_text">Tək toxunur 1 rəqəmi siləcək. Basılı saxlamaq isə tamamilə rəqəmləri sıfırlayacaq.</string>
     <string name="scientific_calculator">Elmi Kalkulyator</string>
     <string name="unit_converter">Ölçü çevirici</string>
     <string name="swap_units">Ölçüləri dəyiş</string>
     <string name="history">Tarix</string>
     <string name="clear_history">Təmizlə</string>
-    <string name="history_cleared">Tarixçə Təmizləndi</string>
     <string name="unit_length_kilometer">Kilometr</string>
     <string name="unit_length_meter">Metr</string>
     <string name="unit_length_centimeter">Santimetr</string>

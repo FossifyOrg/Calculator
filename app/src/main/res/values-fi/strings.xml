@@ -6,10 +6,7 @@
     <string name="history">Historia</string>
     <string name="history_empty">Historiaa ei ole</string>
     <string name="clear_history">Tyhjennä</string>
-    <string name="history_cleared">Historia on tyhjennetty</string>
     <string name="vibrate_on_button_press">Värähdä painikkeista</string>
-    <string name="faq_1_title">Miten C (Tyhjennä) -painike toimii\?</string>
-    <string name="faq_1_text">Sen napautus poistaa yhden merkin kerrallaan ja pitkä painallus tyhjentää kaikki kentät.</string>
     <string name="unit_volume_deciliter">Decilitra</string>
     <string name="unit_area_square_millimeter">Neliömillimetri</string>
     <string name="unit_volume">Tilavuus</string>
@@ -58,7 +55,6 @@
     <string name="unit_volume_gill_us">Gill (US)</string>
     <string name="unit_mass_short_ton">Lyhyt tonni</string>
     <string name="unit_volume_pint_imperial">Pintti (Imperial)</string>
-    <string name="unit_mass_carat_metric">Karaati (Metrijärjestelmä)</string>
     <string name="unit_mass_microgram">Mikrogramma</string>
     <string name="unit_volume_customary_cup_us">Customary Cup (US)</string>
     <string name="unit_length_angstrom">Ångström</string>

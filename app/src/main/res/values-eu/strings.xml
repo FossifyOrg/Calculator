@@ -8,7 +8,6 @@
     <string name="history">Historia</string>
     <string name="history_empty">Historia hutsik dago</string>
     <string name="clear_history">Garbitu</string>
-    <string name="history_cleared">Historia garbitu da</string>
     <string name="vibrate_on_button_press">Dardara egin botoia sakatzean</string>
     <string name="unit_length">Luzera</string>
     <string name="unit_length_kilometer">Kilometro</string>
@@ -77,7 +76,6 @@
     <string name="unit_mass_long_ton">Tona luzea</string>
     <string name="unit_mass_short_ton">Tona laburra</string>
     <string name="unit_mass_carat">Kilate</string>
-    <string name="unit_mass_carat_metric">Kilate (sistema metrikoa)</string>
     <string name="unit_temperature">Tenperatura</string>
     <string name="unit_temperature_celsius">Celsius</string>
     <string name="unit_temperature_fahrenheit">Fahrenheit</string>
@@ -126,7 +124,5 @@
     <string name="unit_energy_therm">Therm</string>
     <string name="unit_energy_foot_pound">Oin-libra</string>
     <string name="unit_energy_erg">Erg</string>
-    <string name="faq_1_title">Nola funtzionatzen du C (garbitu) botoia?</string>
-    <string name="faq_1_text">Behin sakatuta, karaktere bat kenduko da. Luze sakatuz gero, eremu guztiak berrezarri egingo dira aldi berean.</string>
     <string name="unit_mass_dram">Dram</string>
 </resources>

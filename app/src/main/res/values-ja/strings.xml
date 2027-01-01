@@ -6,16 +6,12 @@
     <string name="history">履歴</string>
     <string name="history_empty">履歴はありません</string>
     <string name="clear_history">クリア</string>
-    <string name="history_cleared">履歴をクリアしました</string>
     <string name="vibrate_on_button_press">ボタンを押した時に振動</string>
-    <string name="faq_1_title">C (クリア) ボタンはどのように機能しますか？</string>
-    <string name="faq_1_text">ボタンをタップするたびに1文字ずつ削除されます。ボタンを長押しするとすべてのフィールドがリセットされます。</string>
     <string name="unit_mass_pound">ポンド</string>
     <string name="unit_mass_microgram">マイクログラム</string>
     <string name="unit_volume_cubic_inch">立方インチ</string>
     <string name="unit_mass_long_ton">ロングトン</string>
     <string name="unit_temperature_fahrenheit">華氏</string>
-    <string name="unit_mass_carat_metric">カラット（メートル法）</string>
     <string name="unit_temperature">温度</string>
     <string name="unit_length">長さ</string>
     <string name="unit_length_kilometer">キロメートル</string>

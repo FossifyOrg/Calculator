@@ -23,7 +23,6 @@
     <string name="unit_volume_milliliter">Millilitre</string>
     <string name="history_empty">History is empty</string>
     <string name="clear_history">Clear</string>
-    <string name="history_cleared">History has been cleared</string>
     <string name="vibrate_on_button_press">Vibrate on button press</string>
     <string name="unit_length">Length</string>
     <string name="unit_length_angstrom">Angstrom</string>
@@ -78,7 +77,6 @@
     <string name="unit_mass_long_ton">Long Ton</string>
     <string name="unit_mass_short_ton">Short Ton</string>
     <string name="unit_mass_carat">Carat</string>
-    <string name="unit_mass_carat_metric">Carat (Metric)</string>
     <string name="unit_temperature">Temperature</string>
     <string name="unit_temperature_celsius">Celsius</string>
     <string name="unit_temperature_fahrenheit">Fahrenheit</string>
@@ -127,6 +125,4 @@
     <string name="unit_energy_therm">Therm</string>
     <string name="unit_energy_foot_pound">Foot-pound</string>
     <string name="unit_energy_erg">Erg</string>
-    <string name="faq_1_title">How does the C (Clear) button work?</string>
-    <string name="faq_1_text">Tapping it will remove one character at a time. Long pressing it will reset all fields at once.</string>
 </resources>

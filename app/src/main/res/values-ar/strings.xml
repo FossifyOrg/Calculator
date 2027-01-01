@@ -8,7 +8,6 @@
     <string name="history">التاريخ</string>
     <string name="history_empty">التاريخ فارغ</string>
     <string name="clear_history">مسح</string>
-    <string name="history_cleared">تم مسح التاريخ</string>
     <string name="vibrate_on_button_press">الاهتزاز عند الضغط على الازرار</string>
     <string name="unit_length">المدى</string>
     <string name="unit_length_kilometer">كيلوميتر</string>
@@ -26,8 +25,6 @@
     <string name="unit_volume_cubic_meter">متر مكعب</string>
     <string name="unit_time_week">أسبوع</string>
     <string name="unit_time_year">السنة</string>
-    <string name="faq_1_title">كيف يعمل الزر C (مسح)؟</string>
-    <string name="faq_1_text">النقر على ذلك سوف يزيل حرف واحد في وقت واحد. الضغط لفترة طويلة سوف إعادة تعيين جميع الحقول في وقت واحد.</string>
     <string name="unit_length_angstrom">أنجستروم</string>
     <string name="unit_mass_milligram">ملليغرام</string>
     <string name="unit_volume_liter">لتر</string>
@@ -82,7 +79,6 @@
     <string name="unit_mass_long_ton">طن طويل</string>
     <string name="unit_mass_short_ton">طن قصير</string>
     <string name="unit_mass_carat">قيراط</string>
-    <string name="unit_mass_carat_metric">قيراط (متري)</string>
     <string name="unit_time">الوقت</string>
     <string name="unit_temperature">درجة الحرارة</string>
     <string name="unit_time_hour">الساعة</string>

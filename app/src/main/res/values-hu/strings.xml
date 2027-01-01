@@ -8,7 +8,6 @@
     <string name="history">Előzmények</string>
     <string name="history_empty">Nincsenek előzmények</string>
     <string name="clear_history">Törlés</string>
-    <string name="history_cleared">Az előzmények törlésre kerültek</string>
     <string name="vibrate_on_button_press">Rezgés gombnyomáskor</string>
     <string name="unit_length">Hossz</string>
     <string name="unit_length_kilometer">Kilométer</string>
@@ -63,7 +62,6 @@
     <string name="unit_mass_long_ton">Hosszú tonna</string>
     <string name="unit_mass_short_ton">Rövid tonna</string>
     <string name="unit_mass_carat">Karát</string>
-    <string name="unit_mass_carat_metric">Karát (metrikus)</string>
     <string name="unit_temperature">Hőmérséklet</string>
     <string name="unit_time">Idő</string>
     <string name="unit_time_hour">Óra</string>
@@ -73,8 +71,6 @@
     <string name="unit_time_day">Nap</string>
     <string name="unit_time_week">Hét</string>
     <string name="unit_time_year">Év</string>
-    <string name="faq_1_title">Hogyan működik a C (törlés) gomb\?</string>
-    <string name="faq_1_text">A koppintás egyszerre egy karaktert töröl. A hosszú lenyomás egyszerre állítja alaphelyzetbe az összes mezőt.</string>
     <string name="unit_mass_tonne">Tonna</string>
     <string name="unit_area_acre">Hold</string>
     <string name="unit_length_yard">Yard</string>

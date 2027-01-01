@@ -8,7 +8,6 @@
     <string name="history">Povijest</string>
     <string name="history_empty">Povijest je prazna</string>
     <string name="clear_history">Izbriši</string>
-    <string name="history_cleared">Povijest je izbrisana</string>
     <string name="vibrate_on_button_press">Vibriraj prilikom pritiskanja gumba</string>
     <string name="unit_length">Dužina</string>
     <string name="unit_length_kilometer">Kilometar</string>
@@ -69,7 +68,6 @@
     <string name="unit_mass_long_ton">Imperijalna tona</string>
     <string name="unit_mass_short_ton">Kratka tona</string>
     <string name="unit_mass_carat">Karat</string>
-    <string name="unit_mass_carat_metric">Karat (Metrični)</string>
     <string name="unit_temperature">Temperatura</string>
     <string name="unit_temperature_celsius">Celzijus</string>
     <string name="unit_time">Vrijeme</string>
@@ -80,8 +78,6 @@
     <string name="unit_time_day">Dan</string>
     <string name="unit_time_week">Tjedan</string>
     <string name="unit_time_year">Godina</string>
-    <string name="faq_1_title">Kako funkcionira gumb C (Izbriši)\?</string>
-    <string name="faq_1_text">Dodirom gumba uklanjaju se znakovi jedan po jedan. Dugim pritiskom gumba obnavljaju se sva polja.</string>
     <string name="unit_mass_stone">Kamen</string>
     <string name="unit_mass_grain">Zrno</string>
     <string name="unit_temperature_fahrenheit">Fahrenheit</string>

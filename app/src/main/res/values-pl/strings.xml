@@ -8,7 +8,6 @@
     <string name="history">Historia</string>
     <string name="history_empty">Historia jest pusta</string>
     <string name="clear_history">Wyczyść</string>
-    <string name="history_cleared">Historia została wyczyszczona</string>
     <string name="vibrate_on_button_press">Wibracja przy naciśnięciu przycisku</string>
     <string name="unit_length">Długość</string>
     <string name="unit_length_kilometer">Kilometr</string>
@@ -73,7 +72,6 @@
     <string name="unit_mass_long_ton">Tona angielska</string>
     <string name="unit_mass_short_ton">Tona amerykańska</string>
     <string name="unit_mass_carat">Karat</string>
-    <string name="unit_mass_carat_metric">Karat (metryczny)</string>
     <string name="unit_temperature">Temperatura</string>
     <string name="unit_temperature_celsius">Celsjusz</string>
     <string name="unit_temperature_kelvin">Kelwin</string>
@@ -85,8 +83,6 @@
     <string name="unit_time_day">Dzień</string>
     <string name="unit_time_week">Tydzień</string>
     <string name="unit_time_year">Rok</string>
-    <string name="faq_1_title">Jak działa przycisk C (Wyczyść)?</string>
-    <string name="faq_1_text">Naciśnięcie go usunie jeden znak naraz. Długie naciśnięcie zresetuje wszystkie pola jednocześnie.</string>
     <string name="unit_volume_gill_us">Gill (US)</string>
     <string name="unit_mass_gram">Gram</string>
     <string name="unit_mass_kilogram">Kilogram</string>

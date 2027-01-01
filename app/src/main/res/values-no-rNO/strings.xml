@@ -4,8 +4,6 @@
     <string name="scientific_calculator">Vitenskapelig kalkulator</string>
     <string name="formula_divide_by_zero_error">Feil: Deling på null</string>
     <string name="vibrate_on_button_press">Vibrer ved knappetrykk</string>
-    <string name="faq_1_title">Hvordan fungerer C-knappen (Clear)?</string>
-    <string name="faq_1_text">Et enkelt trykk fjerner ett tegn om gangen, mens et langt trykk tilbakestiller alle feltene.</string>
     <string name="unit_converter">Enhetskalkulator</string>
     <string name="swap_units">Bytt enheter</string>
     <string name="history">Historikk</string>
@@ -17,7 +15,6 @@
     <string name="unit_length_fathom">Favn</string>
     <string name="unit_length_light_year">Lysår</string>
     <string name="clear_history">Tøm</string>
-    <string name="history_cleared">Historikken er tømt</string>
     <string name="unit_length_kilometer">Kilometer</string>
     <string name="unit_length_meter">Meter</string>
     <string name="unit_length_centimeter">Centimeter</string>
@@ -85,7 +82,6 @@
     <string name="unit_mass_grain">Grain</string>
     <string name="unit_mass_dram">Dram</string>
     <string name="unit_mass_carat">Karat</string>
-    <string name="unit_mass_carat_metric">Karat (metrisk)</string>
     <string name="unit_temperature">Temperatur</string>
     <string name="unit_temperature_celsius">Celsius</string>
     <string name="unit_temperature_fahrenheit">Fahrenheit</string>

@@ -8,7 +8,6 @@
     <string name="history">历史记录</string>
     <string name="history_empty">历史记录为空</string>
     <string name="clear_history">清除</string>
-    <string name="history_cleared">已清除历史记录</string>
     <string name="vibrate_on_button_press">按下按钮时振动</string>
     <string name="unit_length">长度</string>
     <string name="unit_length_kilometer">千米</string>
@@ -69,7 +68,6 @@
     <string name="unit_mass_long_ton">长吨</string>
     <string name="unit_mass_short_ton">短吨</string>
     <string name="unit_mass_carat">克拉</string>
-    <string name="unit_mass_carat_metric">克拉（公制）</string>
     <string name="unit_temperature">温度</string>
     <string name="unit_temperature_celsius">摄氏度</string>
     <string name="unit_temperature_fahrenheit">华氏度</string>
@@ -81,8 +79,6 @@
     <string name="unit_time_millisecond">毫秒</string>
     <string name="unit_time_week">周</string>
     <string name="unit_time_year">年</string>
-    <string name="faq_1_title">如何使用 C（清除）按钮？</string>
-    <string name="faq_1_text">点击会删除一个数字，长按会清除所有数字。</string>
     <string name="unit_volume">体积</string>
     <string name="unit_mass_pound">磅</string>
     <string name="unit_mass_dram">打兰</string>

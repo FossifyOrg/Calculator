@@ -8,7 +8,6 @@
     <string name="history">Geschiedenis</string>
     <string name="history_empty">Geschiedenis is leeg</string>
     <string name="clear_history">Wissen</string>
-    <string name="history_cleared">Geschiedenis is gewist</string>
     <string name="vibrate_on_button_press">Trillen bij het indrukken van toetsen</string>
     <string name="unit_length">Lengte</string>
     <string name="unit_length_mile">Mijl</string>
@@ -48,7 +47,6 @@
     <string name="unit_mass_long_ton">Long ton</string>
     <string name="unit_mass_short_ton">Short ton</string>
     <string name="unit_mass_carat">Karaat</string>
-    <string name="unit_mass_carat_metric">Karaat (Metrisch)</string>
     <string name="unit_temperature">Temperatuur</string>
     <string name="unit_time">Tijd</string>
     <string name="unit_time_hour">Uur</string>
@@ -57,8 +55,6 @@
     <string name="unit_time_millisecond">Milliseconde</string>
     <string name="unit_time_day">Dag</string>
     <string name="unit_time_year">Jaar</string>
-    <string name="faq_1_title">Hoe werkt de knop C (Clear)\?</string>
-    <string name="faq_1_text">Kort indrukken verwijdert één karakter per keer. Lang drukken wist direct alle velden.</string>
     <string name="unit_volume_gallon_imperial">Gallon (Engels)</string>
     <string name="unit_volume_quart_imperial">Quart (Engels)</string>
     <string name="unit_volume_pint_imperial">Pint (Engels)</string>

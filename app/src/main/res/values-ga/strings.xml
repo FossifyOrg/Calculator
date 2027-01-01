@@ -61,7 +61,6 @@
     <string name="unit_mass_long_ton">Ton Fada</string>
     <string name="unit_mass_short_ton">Ton Gearr</string>
     <string name="unit_mass_carat">Carat</string>
-    <string name="unit_mass_carat_metric">Carat (Méadrach)</string>
     <string name="unit_temperature">Teocht</string>
     <string name="unit_temperature_celsius">Celsius</string>
     <string name="unit_temperature_fahrenheit">Fahrenheit</string>
@@ -77,7 +76,6 @@
     <string name="unit_converter">Tiontaire aonad</string>
     <string name="swap_units">Aonaid babhtála</string>
     <string name="unit_length_kilometer">Ciliméadar</string>
-    <string name="history_cleared">Tá an stair glanta</string>
     <string name="vibrate_on_button_press">Breith ar an gcnaipe brúigh</string>
     <string name="unit_length_fathom">Fathom</string>
     <string name="unit_length_parsec">Parsec</string>
@@ -90,8 +88,6 @@
     <string name="unit_temperature_rankine">Rankine</string>
     <string name="unit_time_minute">Nóiméad</string>
     <string name="unit_time_week">Seachtain</string>
-    <string name="faq_1_title">Conas a oibríonn an cnaipe C (Soiléir)?</string>
-    <string name="faq_1_text">Má chliceálann tú air, bainfear carachtar amháin ag an am céanna. Nuair a bhrúnn tú i bhfad, athshocróidh sé gach réimse ag an am céanna.</string>
     <string name="unit_volume_legal_cup_us">Corn Dlí (SAM)</string>
     <string name="unit_volume_customary_cup_us">Corn an Chustaim (SAM)</string>
     <string name="unit_speed">Luas</string>

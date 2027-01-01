@@ -8,7 +8,6 @@
     <string name="history">Histórico</string>
     <string name="history_empty">Histórico vazio</string>
     <string name="clear_history">Limpar</string>
-    <string name="history_cleared">O histórico foi limpo</string>
     <string name="vibrate_on_button_press">Vibrar ao premir um botão</string>
     <string name="unit_length">Comprimento</string>
     <string name="unit_length_kilometer">Quilómetros</string>
@@ -24,8 +23,6 @@
     <string name="unit_volume_centiliter">Centilitros</string>
     <string name="unit_volume_deciliter">Decilitros</string>
     <string name="unit_volume_milliliter">Mililitros</string>
-    <string name="faq_1_title">Como funciona o botão C (limpar)\?</string>
-    <string name="faq_1_text">Ao tocar uma vez, os caracteres serão apagados um a um. Um toque longo apaga todos os caracteres de uma vez.</string>
     <string name="unit_area_square_millimeter">Milímetros quadrados</string>
     <string name="unit_area_hectare">Hectares</string>
     <string name="unit_volume_barrel_us">Barril (EUA)</string>
@@ -73,7 +70,6 @@
     <string name="unit_mass_stone">Pedras</string>
     <string name="unit_mass_long_ton">Grande tonelada</string>
     <string name="unit_mass_short_ton">Pequena tonelada</string>
-    <string name="unit_mass_carat_metric">Quilates (Métrico)</string>
     <string name="unit_temperature">Temperatura</string>
     <string name="unit_time">Hora</string>
     <string name="unit_time_hour">Horas</string>

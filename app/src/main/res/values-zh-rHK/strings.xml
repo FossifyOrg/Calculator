@@ -9,7 +9,6 @@
     <string name="history">歷史記錄</string>
     <string name="history_empty">沒有歷史記錄</string>
     <string name="clear_history">清除</string>
-    <string name="history_cleared">已清除歷史記錄</string>
     <string name="unit_length">長度</string>
     <string name="unit_length_kilometer">公里</string>
     <string name="unit_length_meter">米</string>
@@ -78,7 +77,6 @@
     <string name="unit_mass_long_ton">長噸</string>
     <string name="unit_mass_short_ton">短噸</string>
     <string name="unit_mass_carat">克拉</string>
-    <string name="unit_mass_carat_metric">克拉（公制）</string>
     <string name="unit_temperature">溫度</string>
     <string name="unit_temperature_celsius">攝氏</string>
     <string name="unit_temperature_fahrenheit">華氏</string>
@@ -92,8 +90,6 @@
     <string name="unit_time_day">天</string>
     <string name="unit_time_week">星期</string>
     <string name="unit_time_year">年</string>
-    <string name="faq_1_title">C（清除）按鈕如何使用？</string>
-    <string name="faq_1_text">點選一次會刪除一個字元；長按則會一次重設所有欄位。</string>
     <string name="unit_speed">速度</string>
     <string name="unit_speed_meter_per_second">米每秒</string>
     <string name="unit_speed_kilometer_per_second">公里每秒</string>

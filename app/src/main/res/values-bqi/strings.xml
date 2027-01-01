@@ -8,7 +8,6 @@
     <string name="history">ویرگار</string>
     <string name="history_empty">ویرگار پتی هڌ</string>
     <string name="clear_history">پاک کردن</string>
-    <string name="history_cleared">ویرگار پاک وابی</string>
     <string name="unit_length">تۊل</string>
     <string name="unit_length_kilometer">کیلۊمتر</string>
     <string name="unit_length_meter">متر</string>
@@ -78,7 +77,6 @@
     <string name="unit_mass_long_ton">تون بولند</string>
     <string name="unit_mass_short_ton">تون کۊتال</string>
     <string name="unit_mass_carat">قیرات</string>
-    <string name="unit_mass_carat_metric">قیرات (متریک)</string>
     <string name="unit_temperature">دما</string>
     <string name="unit_temperature_celsius">سلسیۊس</string>
     <string name="unit_temperature_fahrenheit">فارنهایت</string>
@@ -92,6 +90,4 @@
     <string name="unit_time_day">رۊز</string>
     <string name="unit_time_week">هفته</string>
     <string name="unit_time_year">سال</string>
-    <string name="faq_1_title">دویمه C (پاک کردن) چتاور کار اکونه؟</string>
-    <string name="faq_1_text">وا زیڌن ری هو، کاراکترا یکی یکی پاک ابۊن. وا زیڌن ریس وو واڌاشتنس، پوی فیلدا وا یک وورنشۊوی ابۊن.</string>
 </resources>

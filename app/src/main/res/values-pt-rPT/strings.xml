@@ -41,7 +41,6 @@
     <string name="clear_history">Limpar</string>
     <string name="unit_area_acre">Acres</string>
     <string name="unit_area_hectare">Hectares</string>
-    <string name="history_cleared">O histórico foi limpo</string>
     <string name="vibrate_on_button_press">Vibrar ao pressionar um botão</string>
     <string name="unit_length">Comprimento</string>
     <string name="unit_volume_gallon_us">Galão (EUA)</string>
@@ -58,7 +57,6 @@
     <string name="unit_mass_pound">Libras</string>
     <string name="unit_mass_grain">Grãos</string>
     <string name="unit_mass_short_ton">Pequena tonelada</string>
-    <string name="unit_mass_carat_metric">Quilates (Métrico)</string>
     <string name="unit_temperature_kelvin">Kelvin</string>
     <string name="unit_time_hour">Horas</string>
     <string name="unit_time">Hora</string>
@@ -79,8 +77,6 @@
     <string name="unit_temperature_rankine">Rankine</string>
     <string name="unit_time_week">Semanas</string>
     <string name="unit_time_year">Anos</string>
-    <string name="faq_1_title">Como funciona o botão C (limpar)?</string>
-    <string name="faq_1_text">Ao tocar uma vez, os caracteres serão apagados um a um. Um toque longo apaga todos os caracteres de uma vez.</string>
     <string name="unit_length_parsec">Parsec</string>
     <string name="unit_volume_centiliter">Centilitros</string>
     <string name="unit_volume_deciliter">Decilitros</string>
