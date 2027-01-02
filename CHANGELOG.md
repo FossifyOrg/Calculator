@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [2.0.0] - 2027-01-02
 ### Added
 - Operator precedence and parentheses ([#7])
 - Scientific functions ([#24])
@@ -21,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Typing a digit after = starts a new calculation ([#41])
 - Clear button now clears the entire input ([#338])
 - Square root now applies to the displayed value ([#267])
+- Updated translations
 
 ## [1.4.0] - 2026-01-30
 ### Added
@@ -111,7 +114,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#293]: https://github.com/FossifyOrg/Calculator/issues/293
 [#338]: https://github.com/FossifyOrg/Calculator/issues/338
 
-[Unreleased]: https://github.com/FossifyOrg/Calculator/compare/1.4.0...HEAD
+[Unreleased]: https://github.com/FossifyOrg/Calculator/compare/2.0.0...HEAD
+[2.0.0]: https://github.com/FossifyOrg/Calculator/compare/1.4.0...2.0.0
 [1.4.0]: https://github.com/FossifyOrg/Calculator/compare/1.3.0...1.4.0
 [1.3.0]: https://github.com/FossifyOrg/Calculator/compare/1.2.0...1.3.0
 [1.2.0]: https://github.com/FossifyOrg/Calculator/compare/1.1.0...1.2.0
