@@ -1,0 +1,20 @@
+Added:
+
+• Operator precedence and parentheses 
+• Scientific functions 
+• Memory functions 
+• Optional live results as you type 
+• Backspace button 
+• Ability to paste and edit formulas 
+• Keyboard and numpad support 
+• Data storage unit converter 
+
+Changed:
+
+• Calculator is now out of beta
+• Redesigned calculator and converter
+• Typing a digit after = starts a new calculation 
+• Clear button now clears the entire input 
+• Square root now applies to the displayed value 
+• Updated translations
+
