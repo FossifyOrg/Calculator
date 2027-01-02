@@ -14,7 +14,6 @@
     <string name="unit_length_micrometer">میکرومتر</string>
     <string name="unit_length_angstrom">آنگستروم</string>
     <string name="app_launcher_name">ماشین حساب</string>
-    <string name="history_cleared">تاریخچه پاک شد</string>
     <string name="unit_length">طول</string>
     <string name="unit_length_nanometer">نانومتر</string>
     <string name="vibrate_on_button_press">لرزش با فشردن دکمه</string>
@@ -78,7 +77,6 @@
     <string name="unit_mass_long_ton">تن بزرگ</string>
     <string name="unit_mass_short_ton">تن کوچک</string>
     <string name="unit_mass_carat">قیراط</string>
-    <string name="unit_mass_carat_metric">قیراط (متریک)</string>
     <string name="unit_temperature">دما</string>
     <string name="unit_temperature_celsius">سلسیوس</string>
     <string name="unit_temperature_fahrenheit">فارنهایت</string>
@@ -127,6 +125,4 @@
     <string name="unit_energy_therm">ترم</string>
     <string name="unit_energy_foot_pound">فوت-پوند</string>
     <string name="unit_energy_erg">ارگ</string>
-    <string name="faq_1_title">دکمهٔ C (پاک کردن) چگونه کار می‌کند؟</string>
-    <string name="faq_1_text">با ضربه زدن روی آن، یک کاراکتر پاک می‌شود. با نگه داشتن طولانی آن، تمام فیلدها به‌یکباره بازنشانی می‌شوند.</string>
 </resources>

@@ -6,10 +6,7 @@
     <string name="history">Zgodovina</string>
     <string name="history_empty">Zgodovina je prazna</string>
     <string name="clear_history">Počisti</string>
-    <string name="history_cleared">Zgodovina je bila izbrisana</string>
     <string name="vibrate_on_button_press">Vibriraj ob pritisku gumba</string>
-    <string name="faq_1_title">Kako deluje gumb C (Clear)\?</string>
-    <string name="faq_1_text">Če ga stisnete, odstranite po en znak naenkrat. Z dolgim pritiskom nanj boste odstranili vsa polja naenkrat.</string>
     <string name="unit_converter">Pretvornik enot</string>
     <string name="swap_units">Zamenjaj enote</string>
     <string name="unit_length">Dolžina</string>
@@ -80,7 +77,6 @@
     <string name="unit_mass_long_ton">Imperialna tona</string>
     <string name="unit_mass_short_ton">Kratka tona</string>
     <string name="unit_mass_carat">Karat</string>
-    <string name="unit_mass_carat_metric">Karat (metrični)</string>
     <string name="unit_temperature">Temperatura</string>
     <string name="unit_temperature_celsius">Celzija</string>
     <string name="unit_temperature_fahrenheit">Fahrenheit</string>

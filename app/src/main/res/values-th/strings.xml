@@ -73,7 +73,6 @@
     <string name="unit_energy_joule">จูล</string>
     <string name="unit_energy_kilojoule">กิโลจูล</string>
     <string name="history_empty">ประวัติว่างเปล่า</string>
-    <string name="history_cleared">ล้างประวัติแล้ว</string>
     <string name="unit_length">ความยาว</string>
     <string name="unit_length_fathom">ฟาทอม</string>
     <string name="unit_length_nautical_mile">ไมล์ทะเล</string>
@@ -101,7 +100,6 @@
     <string name="unit_mass_long_ton">ลองตัน</string>
     <string name="unit_mass_short_ton">ชอร์ตตัน</string>
     <string name="unit_mass_carat">กะรัต</string>
-    <string name="unit_mass_carat_metric">กะรัต (เมตริก)</string>
     <string name="unit_temperature_rankine">แรงกิน</string>
     <string name="unit_speed">ความเร็ว</string>
     <string name="unit_speed_knot">นอต</string>
@@ -127,6 +125,4 @@
     <string name="unit_energy_therm">เทิร์ม</string>
     <string name="unit_energy_foot_pound">ฟุต-ปอนด์</string>
     <string name="unit_energy_erg">เอิร์ก</string>
-    <string name="faq_1_title">ปุ่ม C (Clear) ทำงานอย่างไร?</string>
-    <string name="faq_1_text">แตะหนึ่งครั้งเพื่อลบทีละตัวอักษร หรือกดค้างไว้เพื่อรีเซ็ตทุกช่องพร้อมกัน</string>
 </resources>

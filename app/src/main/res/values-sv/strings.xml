@@ -8,7 +8,6 @@
     <string name="history">Historik</string>
     <string name="history_empty">Historiken är tom</string>
     <string name="clear_history">Rensa</string>
-    <string name="history_cleared">Historiken har rensats</string>
     <string name="vibrate_on_button_press">Vibrera vid knapptryck</string>
     <string name="unit_length">Längd</string>
     <string name="unit_length_micrometer">Mikrometer</string>
@@ -43,7 +42,6 @@
     <string name="unit_mass_tonne">Ton</string>
     <string name="unit_mass_ounce">Uns</string>
     <string name="unit_mass_carat">Carat</string>
-    <string name="unit_mass_carat_metric">Metrisk karat</string>
     <string name="unit_temperature">Temperatur</string>
     <string name="unit_time">Tid</string>
     <string name="unit_time_hour">Timme</string>
@@ -53,8 +51,6 @@
     <string name="unit_time_day">Dygn</string>
     <string name="unit_time_week">Vecka</string>
     <string name="unit_time_year">År</string>
-    <string name="faq_1_title">Hur fungerar knappen C (Rensa)?</string>
-    <string name="faq_1_text">Om du trycker på den tar du bort ett tecken i taget. Om du trycker länge på den återställs alla fält på en gång.</string>
     <string name="unit_length_parsec">Parsec</string>
     <string name="unit_mass_grain">Grain</string>
     <string name="unit_length_yard">Yard</string>

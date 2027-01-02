@@ -4,8 +4,5 @@
     <string name="history">Nakaraan</string>
     <string name="history_empty">Walang nakaraan</string>
     <string name="clear_history">Linisin</string>
-    <string name="history_cleared">Nalinis na ang nakaraan</string>
     <string name="vibrate_on_button_press">Mag-vibrate sa pagpindot</string>
-    <string name="faq_1_title">Paano gumagana ang C (Clear) button\?</string>
-    <string name="faq_1_text">Matatanggal ng isang karakter kapag pinindot ito nang isang beses. Ire-reset naman ang lahat ng mga field kapag mahabang pinindot ito.</string>
 </resources>

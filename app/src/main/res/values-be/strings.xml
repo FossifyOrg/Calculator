@@ -8,7 +8,6 @@
     <string name="history">Гісторыя</string>
     <string name="history_empty">Гісторыя пустая</string>
     <string name="clear_history">Ачысціць</string>
-    <string name="history_cleared">Гісторыя ачышчана</string>
     <string name="vibrate_on_button_press">Вібраваць пры націску на кнопкі</string>
     <string name="unit_length">Даўжыня</string>
     <string name="unit_length_kilometer">Кіламетр</string>
@@ -38,6 +37,4 @@
     <string name="unit_volume_cubic_decimeter">Кубічны дэцыметр</string>
     <string name="unit_volume_cubic_centimeter">Кубічны сантыметр</string>
     <string name="unit_volume_cubic_millimeter">Кубічны міліметр</string>
-    <string name="faq_1_title">Як працуе кнопка C (Ачыстка)\?</string>
-    <string name="faq_1_text">Крананне да яе выдаляе адзін сімвал. Доўгае націсканне на яе ачышчае адразу ўсе палі.</string>
 </resources>

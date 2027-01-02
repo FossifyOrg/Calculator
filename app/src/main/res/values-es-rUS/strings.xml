@@ -8,7 +8,6 @@
     <string name="history">Historial</string>
     <string name="history_empty">El historial está vacío</string>
     <string name="clear_history">Limpiar</string>
-    <string name="history_cleared">El historial ha sido limpiado</string>
     <string name="vibrate_on_button_press">Vibrar al pulsar el botón</string>
     <string name="unit_length">Longitud</string>
     <string name="unit_length_kilometer">Kilómetros</string>
@@ -78,7 +77,6 @@
     <string name="unit_mass_long_ton">Tonelada Larga</string>
     <string name="unit_mass_short_ton">Tonelada corta</string>
     <string name="unit_mass_carat">Quilates</string>
-    <string name="unit_mass_carat_metric">Quilates (Métricos)</string>
     <string name="unit_temperature">Temperatura</string>
     <string name="unit_temperature_celsius">Celsius</string>
     <string name="unit_temperature_fahrenheit">Fahrenheit</string>
@@ -127,6 +125,4 @@
     <string name="unit_energy_therm">Therm</string>
     <string name="unit_energy_foot_pound">Pie-libra</string>
     <string name="unit_energy_erg">Ergio</string>
-    <string name="faq_1_title">¿Cómo funciona el botón C (Clear)?</string>
-    <string name="faq_1_text">Al tocarla, se elimina un carácter a la vez. Al mantenerla presionada, se reinician todos los campos a la vez.</string>
 </resources>

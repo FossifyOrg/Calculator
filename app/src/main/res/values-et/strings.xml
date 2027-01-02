@@ -8,7 +8,6 @@
     <string name="history">Ajalugu</string>
     <string name="history_empty">Ajalugu puudub</string>
     <string name="clear_history">Kustuta</string>
-    <string name="history_cleared">Ajalugu on kustutatud</string>
     <string name="vibrate_on_button_press">Nupuvajutusel vibreeri</string>
     <string name="unit_length">Pikkus</string>
     <string name="unit_length_kilometer">Kilomeeter</string>
@@ -65,7 +64,6 @@
     <string name="unit_mass_long_ton">Pikk tonn</string>
     <string name="unit_mass_short_ton">Lühike tonn</string>
     <string name="unit_mass_carat">Karaat</string>
-    <string name="unit_mass_carat_metric">Karaat (SI)</string>
     <string name="unit_temperature">Temperatuur</string>
     <string name="unit_time">Aeg</string>
     <string name="unit_time_hour">Tund</string>
@@ -73,8 +71,6 @@
     <string name="unit_time_millisecond">Millisekund</string>
     <string name="unit_time_week">Nädal</string>
     <string name="unit_time_year">Aasta</string>
-    <string name="faq_1_title">Kuidas C (Clear) nupp toimib\?</string>
-    <string name="faq_1_text">Üks klõpsatus kustutab ühe numbri. Pikk vajutus eemaldab kogu sisestuse.</string>
     <string name="unit_area">Pindala</string>
     <string name="unit_area_acre">Aaker</string>
     <string name="unit_mass_pound">Nael</string>

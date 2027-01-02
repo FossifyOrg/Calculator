@@ -8,7 +8,6 @@
     <string name="history">História</string>
     <string name="history_empty">História je prázdna</string>
     <string name="clear_history">Vymazať</string>
-    <string name="history_cleared">História bola vymazaná</string>
     <string name="vibrate_on_button_press">Vibrovať pri stlačení tlačidla</string>
     <string name="unit_length">Dĺžka</string>
     <string name="unit_length_millimeter">Milimeter</string>
@@ -61,7 +60,6 @@
     <string name="unit_mass_long_ton">Dlhá tona</string>
     <string name="unit_mass_short_ton">Krátka tona</string>
     <string name="unit_mass_carat">Karát</string>
-    <string name="unit_mass_carat_metric">Karát (Metrický)</string>
     <string name="unit_temperature">Teplota</string>
     <string name="unit_temperature_celsius">Stupeň Celzia</string>
     <string name="unit_time">Čas</string>
@@ -72,8 +70,6 @@
     <string name="unit_time_day">Deň</string>
     <string name="unit_time_week">Týždeň</string>
     <string name="unit_time_year">Rok</string>
-    <string name="faq_1_title">Ako funguje tlačidlo C?</string>
-    <string name="faq_1_text">Jedným stlačením viete vymazať 1 znak. Dlhé podržanie vymaže všetky polia naraz.</string>
     <string name="unit_length_kilometer">Kilometer</string>
     <string name="unit_length_meter">Meter</string>
     <string name="unit_length_centimeter">Centimeter</string>

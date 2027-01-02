@@ -8,7 +8,6 @@
     <string name="history">Verlauf</string>
     <string name="history_empty">Verlauf ist leer</string>
     <string name="clear_history">Leeren</string>
-    <string name="history_cleared">Der Verlauf ist gelöscht worden</string>
     <string name="vibrate_on_button_press">Bei Tastendruck vibrieren</string>
     <string name="unit_length">Länge</string>
     <string name="unit_length_centimeter">Zentimeter</string>
@@ -55,7 +54,6 @@
     <string name="unit_mass_long_ton">Britische Tonne</string>
     <string name="unit_mass_short_ton">Amerikanische Tonne</string>
     <string name="unit_mass_carat">Karat</string>
-    <string name="unit_mass_carat_metric">Karat (Metrisch)</string>
     <string name="unit_temperature">Temperatur</string>
     <string name="unit_temperature_celsius">Grad Celsius</string>
     <string name="unit_temperature_fahrenheit">Grad Fahrenheit</string>
@@ -67,8 +65,6 @@
     <string name="unit_time_day">Tag</string>
     <string name="unit_time_week">Woche</string>
     <string name="unit_time_year">Jahr</string>
-    <string name="faq_1_title">Wie funktioniert die C-Taste (Löschen)\?</string>
-    <string name="faq_1_text">Bei einmaliger Berührung wird ein Zeichen entfernt. Bei langer Berührung werden alle Felder zurück gesetzt.</string>
     <string name="unit_time_minute">Minute</string>
     <string name="unit_length_millimeter">Millimeter</string>
     <string name="unit_length_nanometer">Nanometer</string>

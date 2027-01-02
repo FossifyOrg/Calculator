@@ -6,10 +6,7 @@
     <string name="history">היסטוריה</string>
     <string name="history_empty">ההיסטוריה ריקה</string>
     <string name="clear_history">ניקוי</string>
-    <string name="history_cleared">ההיסטוריה נוקתה</string>
     <string name="vibrate_on_button_press">רטט בעת לחיצה על כפתורים</string>
-    <string name="faq_1_title">כיצד פועל לחצן C (ניקוי)\?</string>
-    <string name="faq_1_text">הקשה עליו תסיר תו אחד בכל פעם. לחיצה ארוכה עליו תאפס את כל השדות בבת אחת.</string>
     <string name="unit_area_square_inch">אינץ\' רבוע</string>
     <string name="unit_length_millimeter">מילימטר</string>
     <string name="unit_length_kilometer">קילומטר</string>
@@ -74,7 +71,6 @@
     <string name="unit_mass_grain">גראין</string>
     <string name="unit_mass_dram">לגימה</string>
     <string name="unit_volume_deciliter">דציליטר</string>
-    <string name="unit_mass_carat_metric">קראט (מטרי)</string>
     <string name="unit_mass_carat">קראט</string>
     <string name="unit_mass_kilogram">קילוגרם</string>
     <string name="unit_volume_quart_imperial">קוורט (אימפריאלי)</string>

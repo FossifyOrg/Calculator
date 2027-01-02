@@ -6,10 +6,7 @@
     <string name="history">Vēsture</string>
     <string name="history_empty">Vēsture ir tukša</string>
     <string name="clear_history">Skaidrs</string>
-    <string name="history_cleared">Vēsture ir dzēsta</string>
     <string name="vibrate_on_button_press">Vibrēšana pēc pogas nospiešanas</string>
-    <string name="faq_1_title">Kā darbojas poga C (Notīrīt)\?</string>
-    <string name="faq_1_text">Pieskarieties tai, lai noņemtu vienu rakstzīmi vienlaikus. Ilgstoši nospiežot to, tiks atiestatīti visi lauki vienlaicīgi.</string>
     <string name="unit_energy_megawatt_hour">Megavatstunda</string>
     <string name="unit_energy_kilowatt_hour">Kilovatstunda</string>
     <string name="unit_energy_watt_hour">Vatstunda</string>
