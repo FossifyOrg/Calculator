@@ -185,4 +185,27 @@
     <string name="unit_data_kilobyte">千字节</string>
     <string name="unit_data_megabit">兆比特</string>
     <string name="unit_data_megabyte">兆字节</string>
+    <string name="unit_data_gigabit">千兆比特</string>
+    <string name="unit_data_gigabyte">千兆字节</string>
+    <string name="unit_data_terabit">太比特</string>
+    <string name="unit_data_terabyte">太字节</string>
+    <string name="unit_data_petabit">拍比特</string>
+    <string name="unit_data_petabyte">拍字节</string>
+    <string name="unit_data_kibibit">二进制千比特</string>
+    <string name="unit_data_kibibyte">二进制千字节</string>
+    <string name="unit_data_mebibit">二进制兆比特</string>
+    <string name="unit_data_mebibyte">二进制兆字节</string>
+    <string name="toggle_sign">切换符号</string>
+    <string name="unit_data_gibibit">二进制千比特</string>
+    <string name="unit_data_gibibyte">二进制千字节</string>
+    <string name="unit_data_tebibit">二进制太比特</string>
+    <string name="unit_data_tebibyte">二进制太字节</string>
+    <string name="unit_data_pebibit">二进制拍比特</string>
+    <string name="unit_data_pebibyte">二进制拍字节</string>
+    <string name="more_digits">更多位数</string>
+    <string name="negative_even_root">负数没有实数偶次方根</string>
+    <string name="invalid_root_degree">使用非零整数作为根的次数</string>
+    <string name="invalid_factorial">对阶乘输入零或正整数</string>
+    <string name="nonpositive_log">对数需要一个大于 0 的数</string>
+    <string name="more_digits_unavailable">无法计算更多位数</string>
 </resources>
